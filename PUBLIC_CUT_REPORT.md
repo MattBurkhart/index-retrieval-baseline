@@ -9,7 +9,7 @@ The public version is an allow-listed export of a private working repository, wi
 Each file's SHA-256, its size in bytes and its path. This report is the one file not listed.
 
 ```text
-9a42f116fefe92f9c3fa0d93d0f8cb7f41ef217b74608c61cf87505506c671c0        513  .github/workflows/checks.yml
+f3f8de1e52faa6c7e036e5027cb814de74cd1ee3ea27d31471b334252c6c74b7        514  .github/workflows/checks.yml
 1d5f88601ff13518a0205e827b0cea8ff4db8cccf52fbddc22025d83af4a9462        715  .gitignore
 b53d14f42efac2fb0aed6a1de494c0405ae38831fd93ac1d498b8837c8872a5d      2,269  DATA.md
 982e403ac69486e75f07e3cccf43b198c1be349c43deef57a4bc162769eefb00      1,070  LICENSE
@@ -134,8 +134,8 @@ ac885f7f8931db2efb5b17866d88b3c95ed3514645c47a4015f381918e2dfcea      1,371  tes
 
 ```text
 files            121
-bytes            10,687,405
-digest of them   8b8854a1ee1fd841f62bdef797798ad3506f08bad18986dac0b6fbc54f9352b3
+bytes            10,687,406
+digest of them   745f0f719e62949a4ee5272b333361ad46cfa375e91ce7bf3766baec6cff828b
 ```
 
 The digest is the SHA-256 of the lines `<a file's SHA-256>  <its path>`, in the order above.
@@ -247,6 +247,6 @@ skipped: the working record (docs/build-record/) is not in the public version  (
 
 - **The data's license** is set when the index is released. `DATA.md` says so.
 - **The video** is unlisted until the reveal. The README gives its address.
-- **The workflow** runs the checks on GitHub's Linux runner under Python 3.9 and 3.12. Its runs are on the repository's Actions tab.
+- **The workflow** runs the checks on GitHub's Linux runner under Python 3.11 and 3.15. Its runs are on the repository's Actions tab.
 - **The checks** ran before release on a Mac and on one Linux machine under Python 3.10. Exact search adds up a dot product one way from Python 3.12 and another before it, and the scores are rounded to six places. The two agree.
 - **The summary can't be rebuilt here.** Its input is kept private. The rebuild check ran in the working repository, before this folder was written: it is rule 7 above.
