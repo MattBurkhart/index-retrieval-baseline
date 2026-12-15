@@ -1,0 +1,44 @@
+{
+ "what": "The files built by baseline/upload.py for the owner to upload by hand. Public data only: the chunks with their vectors, the made-up public questions, and the index's public claims as a table. Nothing made from the test set.",
+ "files": {
+  "claims.jsonl": {
+   "sha256": "e83a7a604168539a971b8d46e9f3c6d57d7df9bd1b74c006fbbc066901907ab2",
+   "bytes": 910372,
+   "rows": 686
+  },
+  "claims_columns.json": {
+   "sha256": "3020ee87a09b0db6039042650f7e946d101744075ba5daea5dcfd22da046a094",
+   "bytes": 7247
+  },
+  "local_exact.jsonl": {
+   "sha256": "4f7b0ac5afad6a079a66c1827b05512f849f299b1a92135af08b48b882bbfc9c",
+   "bytes": 66110,
+   "rows": 152
+  },
+  "public_query_vectors.jsonl": {
+   "sha256": "5881acf468bb1516908e3401245d208cdeaf3050e13ee16186603ef8ce4a4451",
+   "bytes": 533497,
+   "rows": 38
+  },
+  "public_questions.jsonl": {
+   "sha256": "acef303ba870f14cbecc743eaba952b547a0c2f26d9c6b1340ce98e70ecc32b8",
+   "bytes": 4957,
+   "rows": 38
+  },
+  "r1.jsonl": {
+   "sha256": "29a4e20b58f9ca84fe9460858616c7f0db309e7159ebbb57d538ff4465e5a50a",
+   "bytes": 10253103,
+   "rows": 686
+  },
+  "r2a.jsonl": {
+   "sha256": "733aa15a54f137f6be5c5436e60a2bb62605194db2a6ef8a708907af350c3590",
+   "bytes": 9637665,
+   "rows": 634
+  },
+  "r2b.jsonl": {
+   "sha256": "8cb938638efc482b14feb8cb1b9dcf717ad9b93a33d2d0e268774032218aa65f",
+   "bytes": 5228483,
+   "rows": 324
+  }
+ }
+}

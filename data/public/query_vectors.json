@@ -1,0 +1,21 @@
+{
+ "what": "The made-up public questions' vectors, made by baseline/embed.py. Committed as made.",
+ "model": {
+  "repository": "Qwen/Qwen3-Embedding-0.6B",
+  "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+  "weights_sha256": "0437e45c94563b09e13cb7a64478fc406947a93cb34a7e05870fc8dcd48e23fd",
+  "licence": "Apache-2.0 (docs/sources.md, S7)"
+ },
+ "query_prompt": "Instruct: Given a web search query, retrieve relevant passages that answer the query\nQuery:",
+ "rows": 38,
+ "dim": 1024,
+ "questions_sha256": "cf03a2db0ee1e02303c81adc6f3e9cd83dee5cea53c00f70c556005ea55d7628",
+ "sha256": "89491469a4586429bcd42eda4e69556fad8bdeeb9309fcecc0c57d738873436a",
+ "libraries": {
+  "python": "3.13.17",
+  "torch": "2.15.0",
+  "sentence_transformers": "6.3.0",
+  "transformers": "5.27.1",
+  "numpy": "2.5.5"
+ }
+}

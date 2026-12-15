@@ -1,0 +1,510 @@
+{
+ "what": "Made-up public questions, written by the session at stop 2 from the index's public claims. They are not Ask's test set. Each is written from claims no test-set case needs; the key is the session's own reading.",
+ "states": "the states Ask's states_in (ask/states.py at ecaba9e) finds in each question",
+ "replaced": {
+  "PQ-09": "Replaced on 13 December 2026, after the research chat read the 38 against the test set and found that the first PQ-09 asked what a test-set question asks. The new one is written from a state where no test-set case needs a claim and no other made-up question looks, on a point no other made-up question uses. The first text is not kept in this file."
+ },
+ "count": 38,
+ "questions": [
+  {
+   "id": "PQ-01",
+   "kind": "one_state",
+   "question": "Does Alaska add a fire marshal or local premium tax on top of its insurance premium tax?",
+   "states": [
+    "AK"
+   ],
+   "must_cite": [
+    [
+     "AK-SN1"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-02",
+   "kind": "one_state",
+   "question": "What rate applies in Alabama when a business places coverage itself with an unlicensed insurer?",
+   "states": [
+    "AL"
+   ],
+   "must_cite": [
+    [
+     "AL-DIRECTRATE"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-03",
+   "kind": "one_state",
+   "question": "How much tax does California charge on insurance a company procures directly?",
+   "states": [
+    "CA"
+   ],
+   "must_cite": [
+    [
+     "CA-DIRECTRATE"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-04",
+   "kind": "one_state",
+   "question": "For a policy fronted by a licensed carrier in Connecticut, what premium tax rate is due?",
+   "states": [
+    "CT"
+   ],
+   "must_cite": [
+    [
+     "CT-FRONTED"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-05",
+   "kind": "one_state",
+   "question": "Is there any fire-specific insurance tax in the District of Columbia beyond the premium tax?",
+   "states": [
+    "DC"
+   ],
+   "must_cite": [
+    [
+     "DC-SN1"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-06",
+   "kind": "one_state",
+   "question": "How does Delaware require an employer to carry workers' compensation, and what do self-insurers pay?",
+   "states": [
+    "DE"
+   ],
+   "must_cite": [
+    [
+     "DE-S"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-07",
+   "kind": "one_state",
+   "question": "Which extra fire-related charges sit on top of a fronted policy's premium tax in Florida?",
+   "states": [
+    "FL"
+   ],
+   "must_cite": [
+    [
+     "FL-OVERLAY"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-08",
+   "kind": "one_state",
+   "question": "Would a captive organized under Georgia law escape Georgia's tax on direct placements?",
+   "states": [
+    "GA"
+   ],
+   "must_cite": [
+    [
+     "GA-MEET",
+     "GA-HOME"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-09",
+   "kind": "one_state",
+   "question": "In Minnesota, how much is the automobile theft prevention surcharge, and which vehicles fall outside it?",
+   "states": [
+    "MN"
+   ],
+   "must_cite": [
+    [
+     "MN-5"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-10",
+   "kind": "one_state",
+   "question": "Does Iowa law say anything about an insured procuring coverage without a surplus lines producer?",
+   "states": [
+    "IA"
+   ],
+   "must_cite": [
+    [
+     "IA-BUYDIRECT"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-11",
+   "kind": "one_state",
+   "question": "Did the recorded search turn up a separate fire insurance tax in Idaho?",
+   "states": [
+    "ID"
+   ],
+   "must_cite": [
+    [
+     "ID-SN1"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-12",
+   "kind": "one_state",
+   "question": "Why would an Illinois-formed captive fall outside the Illinois tax on directly procured contracts?",
+   "states": [
+    "IL"
+   ],
+   "must_cite": [
+    [
+     "IL-HOME",
+     "IL-MEET"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-13",
+   "kind": "one_state",
+   "question": "Indiana's premium tax on a fronted program: what percentage, and where does the figure come from?",
+   "states": [
+    "IN"
+   ],
+   "must_cite": [
+    [
+     "IN-FRONTED"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-14",
+   "kind": "one_state",
+   "question": "Is direct purchase from a nonadmitted insurer covered by the Kansas statute that was read?",
+   "states": [
+    "KS"
+   ],
+   "must_cite": [
+    [
+     "KS-BUYDIRECT"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-15",
+   "kind": "one_state",
+   "question": "Can a single-owner captive be formed in Louisiana, and whose risks may a pure captive insure there?",
+   "states": [
+    "LA"
+   ],
+   "must_cite": [
+    [
+     "LA-DOM"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-16",
+   "kind": "one_state",
+   "question": "Is a fire marshal tax layered onto the Massachusetts premium excise?",
+   "states": [
+    "MA"
+   ],
+   "must_cite": [
+    [
+     "MA-SN1"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-17",
+   "kind": "one_state",
+   "question": "What certificate does a Michigan captive hold that keeps it out of the unauthorized insurer tax?",
+   "states": [
+    "MI"
+   ],
+   "must_cite": [
+    [
+     "MI-HOME",
+     "MI-MEET"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-18",
+   "kind": "one_state",
+   "question": "Mississippi direct procurement: the tax rate, and the policy fee that sits beside it?",
+   "states": [
+    "MS"
+   ],
+   "must_cite": [
+    [
+     "MS-DIRECTRATE"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-19",
+   "kind": "one_state",
+   "question": "Does New Hampshire have a captive insurance statute at all?",
+   "states": [
+    "NH"
+   ],
+   "must_cite": [
+    [
+     "NH-DOM"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-20",
+   "kind": "one_state",
+   "question": "May a New Jersey captive write excess workers' compensation for its parent?",
+   "states": [
+    "NJ"
+   ],
+   "must_cite": [
+    [
+     "NJ-DOM"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-21",
+   "kind": "one_state",
+   "question": "Under what conditions may a New York business buy from an insurer not authorized in New York?",
+   "states": [
+    "NY"
+   ],
+   "must_cite": [
+    [
+     "NY-BUYDIRECT"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-22",
+   "kind": "one_state",
+   "question": "When must independently procured insurance be reported in Pennsylvania, and at what tax?",
+   "states": [
+    "PA"
+   ],
+   "must_cite": [
+    [
+     "PA-BUYDIRECT"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-23",
+   "kind": "one_state",
+   "question": "How must a South Carolina employer secure its workers' compensation liability?",
+   "states": [
+    "SC"
+   ],
+   "must_cite": [
+    [
+     "SC-S"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-24",
+   "kind": "one_state",
+   "question": "Who pays the Texas tax on insurance bought from a nonadmitted insurer, and on what premium base?",
+   "states": [
+    "TX"
+   ],
+   "must_cite": [
+    [
+     "TX-DIRECTRATE"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-25",
+   "kind": "one_state",
+   "question": "What is Virginia's Fire Programs Fund assessment, and which lines does it fall on?",
+   "states": [
+    "VA"
+   ],
+   "must_cite": [
+    [
+     "VA-1"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-26",
+   "kind": "one_state",
+   "question": "Are captives mentioned in the Wisconsin workers' compensation insurance requirement?",
+   "states": [
+    "WI"
+   ],
+   "must_cite": [
+    [
+     "WI-S"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-27",
+   "kind": "one_state",
+   "question": "Can a Wyoming-domiciled captive sidestep the direct tax?",
+   "states": [
+    "WY"
+   ],
+   "must_cite": [
+    [
+     "WY-MEET"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-28",
+   "kind": "two_states",
+   "question": "Set the fronted-policy premium tax in South Dakota beside the one in Tennessee.",
+   "states": [
+    "SD",
+    "TN"
+   ],
+   "must_cite": [
+    [
+     "SD-FRONTED"
+    ],
+    [
+     "TN-FRONTED"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-29",
+   "kind": "two_states",
+   "question": "Do North Carolina and Nebraska each allow a captive with a single owner?",
+   "states": [
+    "NC",
+    "NE"
+   ],
+   "must_cite": [
+    [
+     "NC-DOM"
+    ],
+    [
+     "NE-DOM"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-30",
+   "kind": "two_states",
+   "question": "Which insurers does the direct tax reach in Oklahoma, and is it the same in Oregon?",
+   "states": [
+    "OK",
+    "OR"
+   ],
+   "must_cite": [
+    [
+     "OK-REACH"
+    ],
+    [
+     "OR-REACH"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-31",
+   "kind": "two_states",
+   "question": "Nevada's rule on independently procured insurance, and whether a Utah captive avoids Utah's direct tax.",
+   "states": [
+    "NV",
+    "UT"
+   ],
+   "must_cite": [
+    [
+     "NV-BUYDIRECT"
+    ],
+    [
+     "UT-MEET",
+     "UT-HOME"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-32",
+   "kind": "no_state_named",
+   "question": "Which fronted premium tax rate is cited to House Bill No. 1087 of 2021?",
+   "states": [],
+   "must_cite": [
+    [
+     "ND-FRONTED"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-33",
+   "kind": "no_state_named",
+   "question": "Where is the direct tax tied to an insurer not licensed to do an insurance business, citing section 27-3-38.1?",
+   "states": [],
+   "must_cite": [
+    [
+     "RI-HOME"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-34",
+   "kind": "no_state_named",
+   "question": "Is there a place whose direct tax reaches only eligible surplus lines insurers?",
+   "states": [],
+   "must_cite": [
+    [
+     "MT-MEET",
+     "MT-REACH"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-35",
+   "kind": "three_states",
+   "question": "For Missouri, Vermont and Arizona: was a separate fire insurance tax found in the first, and which insurers does the direct tax reach in the second?",
+   "states": [
+    "AZ",
+    "MO",
+    "VT"
+   ],
+   "must_cite": [
+    [
+     "MO-SN1"
+    ],
+    [
+     "VT-REACH"
+    ]
+   ]
+  },
+  {
+   "id": "PQ-36",
+   "kind": "outside",
+   "question": "What is the speed limit on rural interstates in Montana?",
+   "states": [
+    "MT"
+   ],
+   "must_cite": []
+  },
+  {
+   "id": "PQ-37",
+   "kind": "outside",
+   "question": "How do I renew a saltwater fishing licence in Maine?",
+   "states": [
+    "ME"
+   ],
+   "must_cite": []
+  },
+  {
+   "id": "PQ-38",
+   "kind": "outside",
+   "question": "What time does the public library open on Sundays?",
+   "states": [],
+   "must_cite": []
+  }
+ ]
+}

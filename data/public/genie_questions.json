@@ -1,0 +1,431 @@
+{
+ "what": "Made-up public questions for the Genie Agent, written by the session at stop 3a from the index's public claims. They are structured: counts, lists and filters over the table of claims. They are not Ask's test set.",
+ "status": "READ by the research chat against the test set on 13 December 2026: all eleven passed. A Genie question that is new or changed is read again before it is typed into Genie or used. None is in an upload file: they are typed by hand.",
+ "states": "the states Ask's states_in (ask/states.py at ecaba9e) finds in each question",
+ "sql": "a reference query over the bare table name, in SQL that SQLite and Databricks both read; `answer` is what it gives on this Mac, from the committed slices. It is the session's own reading of the question.",
+ "count": 11,
+ "questions": [
+  {
+   "id": "GQ-01",
+   "kind": "count",
+   "question": "How many rows does the table hold for each kind of claim? Give the kinds with their counts, largest count first.",
+   "states": [],
+   "sql": "SELECT kind, COUNT(*) AS claims FROM state_captive_claims GROUP BY kind ORDER BY claims DESC, kind",
+   "answer": {
+    "columns": [
+     "kind",
+     "claims"
+    ],
+    "rows": [
+     [
+      "charge",
+      239
+     ],
+     [
+      "buydirect",
+      51
+     ],
+     [
+      "directrate",
+      51
+     ],
+     [
+      "dom",
+      51
+     ],
+     [
+      "fronted",
+      51
+     ],
+     [
+      "meet",
+      51
+     ],
+     [
+      "reach",
+      51
+     ],
+     [
+      "home",
+      33
+     ],
+     [
+      "searched",
+      33
+     ],
+     [
+      "open",
+      29
+     ],
+     [
+      "profile",
+      24
+     ],
+     [
+      "profile_v1",
+      12
+     ],
+     [
+      "overlay",
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "id": "GQ-02",
+   "kind": "count",
+   "question": "How many claims carry each tier letter, and how many carry no tier at all?",
+   "states": [],
+   "sql": "SELECT tier, COUNT(*) AS claims FROM state_captive_claims GROUP BY tier ORDER BY tier",
+   "answer": {
+    "columns": [
+     "tier",
+     "claims"
+    ],
+    "rows": [
+     [
+      null,
+      62
+     ],
+     [
+      "A",
+      470
+     ],
+     [
+      "B",
+      138
+     ],
+     [
+      "D",
+      1
+     ],
+     [
+      "n/a",
+      15
+     ]
+    ]
+   }
+  },
+  {
+   "id": "GQ-03",
+   "kind": "list",
+   "question": "Which states have a claim that is marked not settled, and how many such claims does each of them have?",
+   "states": [],
+   "sql": "SELECT state, COUNT(*) AS claims FROM state_captive_claims WHERE not_settled = TRUE GROUP BY state ORDER BY state",
+   "answer": {
+    "columns": [
+     "state",
+     "claims"
+    ],
+    "rows": [
+     [
+      "DC",
+      3
+     ],
+     [
+      "MA",
+      1
+     ],
+     [
+      "VA",
+      3
+     ],
+     [
+      "WV",
+      3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "GQ-04",
+   "kind": "list",
+   "question": "Which states have more than seventeen rows in the table? Show each with its number of rows.",
+   "states": [],
+   "sql": "SELECT state, COUNT(*) AS claims FROM state_captive_claims GROUP BY state HAVING COUNT(*) > 17 ORDER BY claims DESC, state",
+   "answer": {
+    "columns": [
+     "state",
+     "claims"
+    ],
+    "rows": [
+     [
+      "CO",
+      21
+     ],
+     [
+      "TX",
+      21
+     ],
+     [
+      "FL",
+      19
+     ],
+     [
+      "AR",
+      18
+     ],
+     [
+      "GA",
+      18
+     ]
+    ]
+   }
+  },
+  {
+   "id": "GQ-05",
+   "kind": "filter",
+   "question": "Among the rows whose kind is charge, how many rows are there under each topic?",
+   "states": [],
+   "sql": "SELECT topic, COUNT(*) AS claims FROM state_captive_claims WHERE kind = 'charge' GROUP BY topic ORDER BY claims DESC, topic",
+   "answer": {
+    "columns": [
+     "topic",
+     "claims"
+    ],
+    "rows": [
+     [
+      "wc_charges",
+      60
+     ],
+     [
+      "guaranty",
+      54
+     ],
+     [
+      "wc_structure",
+      51
+     ],
+     [
+      "premium_addons",
+      47
+     ],
+     [
+      "other_charges",
+      17
+     ],
+     [
+      "direct_path",
+      5
+     ],
+     [
+      "insurer_level",
+      5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "GQ-06",
+   "kind": "filter",
+   "question": "List the states that have more than six rows of kind charge, with the count for each.",
+   "states": [],
+   "sql": "SELECT state, COUNT(*) AS claims FROM state_captive_claims WHERE kind = 'charge' GROUP BY state HAVING COUNT(*) > 6 ORDER BY claims DESC, state",
+   "answer": {
+    "columns": [
+     "state",
+     "claims"
+    ],
+    "rows": [
+     [
+      "TX",
+      11
+     ],
+     [
+      "FL",
+      10
+     ],
+     [
+      "CO",
+      7
+     ],
+     [
+      "IL",
+      7
+     ],
+     [
+      "LA",
+      7
+     ],
+     [
+      "MS",
+      7
+     ],
+     [
+      "NY",
+      7
+     ]
+    ]
+   }
+  },
+  {
+   "id": "GQ-07",
+   "kind": "count",
+   "question": "On which read dates were the table's claims last read, and how many claims have each date? Count the claims with no read date as well.",
+   "states": [],
+   "sql": "SELECT read_date, COUNT(*) AS claims FROM state_captive_claims GROUP BY read_date ORDER BY read_date",
+   "answer": {
+    "columns": [
+     "read_date",
+     "claims"
+    ],
+    "rows": [
+     [
+      null,
+      129
+     ],
+     [
+      "2026-11-25",
+      26
+     ],
+     [
+      "2026-11-26",
+      19
+     ],
+     [
+      "2026-11-27",
+      1
+     ],
+     [
+      "2026-11-28",
+      102
+     ],
+     [
+      "2026-11-29",
+      344
+     ],
+     [
+      "2026-11-30",
+      46
+     ],
+     [
+      "2026-12-10",
+      19
+     ]
+    ]
+   }
+  },
+  {
+   "id": "GQ-08",
+   "kind": "count",
+   "question": "How many states have no row of kind searched?",
+   "states": [],
+   "sql": "SELECT COUNT(DISTINCT state) AS states FROM state_captive_claims WHERE state NOT IN (SELECT state FROM state_captive_claims WHERE kind = 'searched')",
+   "answer": {
+    "columns": [
+     "states"
+    ],
+    "rows": [
+     [
+      23
+     ]
+    ]
+   }
+  },
+  {
+   "id": "GQ-09",
+   "kind": "filter",
+   "question": "For Colorado, how many rows are there of each kind?",
+   "states": [
+    "CO"
+   ],
+   "sql": "SELECT kind, COUNT(*) AS claims FROM state_captive_claims WHERE state = 'CO' GROUP BY kind ORDER BY claims DESC, kind",
+   "answer": {
+    "columns": [
+     "kind",
+     "claims"
+    ],
+    "rows": [
+     [
+      "charge",
+      7
+     ],
+     [
+      "open",
+      5
+     ],
+     [
+      "buydirect",
+      1
+     ],
+     [
+      "directrate",
+      1
+     ],
+     [
+      "dom",
+      1
+     ],
+     [
+      "fronted",
+      1
+     ],
+     [
+      "home",
+      1
+     ],
+     [
+      "meet",
+      1
+     ],
+     [
+      "profile",
+      1
+     ],
+     [
+      "reach",
+      1
+     ],
+     [
+      "searched",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "GQ-10",
+   "kind": "list",
+   "question": "Which rows are flagged as resting on a source that is not published? Give the state and the kind of each.",
+   "states": [],
+   "sql": "SELECT state, kind FROM state_captive_claims WHERE unpublished_source = TRUE ORDER BY state, kind",
+   "answer": {
+    "columns": [
+     "state",
+     "kind"
+    ],
+    "rows": [
+     [
+      "MA",
+      "buydirect"
+     ],
+     [
+      "MT",
+      "charge"
+     ],
+     [
+      "MT",
+      "profile_v1"
+     ],
+     [
+      "UT",
+      "profile_v1"
+     ],
+     [
+      "VT",
+      "profile_v1"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "GQ-11",
+   "kind": "not_in_table",
+   "question": "What is the population of each state in the table?",
+   "states": [],
+   "sql": null,
+   "answer": "not in this table"
+  }
+ ]
+}

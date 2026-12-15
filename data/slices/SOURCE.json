@@ -1,0 +1,386 @@
+{
+ "what": "The index's public state files, pinned byte for byte. Written only by tools/pin_slices.py; never hand-edited.",
+ "index": {
+  "repository": "state-captive-index",
+  "commit": "98419b0",
+  "commit_full": "98419b030db8a7736acd92a6ced6f793e6d2ece5",
+  "path": "site/data/states"
+ },
+ "export_sha256": "2daf0432913fab5aee0b0357afc99fd3cd6f2bc7a4dcb24a9fddd840f2bfddf2",
+ "data_date": [
+  "2026-12-10"
+ ],
+ "files": {
+  "alabama.json": {
+   "sha256": "0a43185cf72175feae6d019cadb05090347204a3ee61ea21cb1466e8a9ad74f7",
+   "state": "AL",
+   "name": "Alabama",
+   "slug": "alabama",
+   "claims": 12
+  },
+  "alaska.json": {
+   "sha256": "a89712ed295ff429f5e36d10a20bed5c4a64a3715f87cdb7163a35f0fed5cf1b",
+   "state": "AK",
+   "name": "Alaska",
+   "slug": "alaska",
+   "claims": 13
+  },
+  "arizona.json": {
+   "sha256": "ed3ccb578f4621b5d17c9e98af0157d8b1ac5c08b1eb1fd2c3b6170d22c2b1ba",
+   "state": "AZ",
+   "name": "Arizona",
+   "slug": "arizona",
+   "claims": 13
+  },
+  "arkansas.json": {
+   "sha256": "a6cec0de97377ec57b51411afb5d8c2ed71af67e14398722bc2479a3afd188a1",
+   "state": "AR",
+   "name": "Arkansas",
+   "slug": "arkansas",
+   "claims": 18
+  },
+  "california.json": {
+   "sha256": "490a5d4f63d0d437600e370c2e2173e602e9532241739b7c23303c45a51da209",
+   "state": "CA",
+   "name": "California",
+   "slug": "california",
+   "claims": 14
+  },
+  "colorado.json": {
+   "sha256": "3e826f1813f05481eb2fc709660ae3c02ee2ad476413329295c3b47e17474b1d",
+   "state": "CO",
+   "name": "Colorado",
+   "slug": "colorado",
+   "claims": 21
+  },
+  "connecticut.json": {
+   "sha256": "e63bee0496b5efff37085555b32be1ff215d040b4c54c1f31222dfc3ae94ec2c",
+   "state": "CT",
+   "name": "Connecticut",
+   "slug": "connecticut",
+   "claims": 17
+  },
+  "delaware.json": {
+   "sha256": "f0dabd82296aad2c7e2291591f7e76b7b9fd3261dbf8de16c2b7026f80f2a212",
+   "state": "DE",
+   "name": "Delaware",
+   "slug": "delaware",
+   "claims": 17
+  },
+  "district-of-columbia.json": {
+   "sha256": "981730c0025914022e5813155bc0fe4cf2bf305423c521e179f4a9e5042da884",
+   "state": "DC",
+   "name": "District of Columbia",
+   "slug": "district-of-columbia",
+   "claims": 11
+  },
+  "florida.json": {
+   "sha256": "e5464f2b65125279ec88a1e286030977cba3d411963905e1bc7ad7d715c305e9",
+   "state": "FL",
+   "name": "Florida",
+   "slug": "florida",
+   "claims": 19
+  },
+  "georgia.json": {
+   "sha256": "6a801df1b36d97e271d70eb261f671bb264ac0f5caa1d8dfcef27baeb5cc6a55",
+   "state": "GA",
+   "name": "Georgia",
+   "slug": "georgia",
+   "claims": 18
+  },
+  "hawaii.json": {
+   "sha256": "054483e490fc948b9a31cccb257cc060a3a5167e66f8c4cbfaf51bd1f5d33578",
+   "state": "HI",
+   "name": "Hawaii",
+   "slug": "hawaii",
+   "claims": 15
+  },
+  "idaho.json": {
+   "sha256": "61318319cc6860c34bacf15cd39bac9358751da4ad692f56a9b2f511902fe436",
+   "state": "ID",
+   "name": "Idaho",
+   "slug": "idaho",
+   "claims": 11
+  },
+  "illinois.json": {
+   "sha256": "ce8e1b62df42803064f7df40e46193736640b99e885678e7a7674146fd7d3ade",
+   "state": "IL",
+   "name": "Illinois",
+   "slug": "illinois",
+   "claims": 16
+  },
+  "indiana.json": {
+   "sha256": "ec3b8fb9c32f267906e05cb179966d07f32b953e9fa6d0d4149c38955ee0e5db",
+   "state": "IN",
+   "name": "Indiana",
+   "slug": "indiana",
+   "claims": 10
+  },
+  "iowa.json": {
+   "sha256": "0f2459ec3f63371e1e551346a71e875afdc05a80015f39c17074fcd646fc8d5b",
+   "state": "IA",
+   "name": "Iowa",
+   "slug": "iowa",
+   "claims": 14
+  },
+  "kansas.json": {
+   "sha256": "05ee917497c694acd0e6705f74d478ae95740716499220975b0766063a17a942",
+   "state": "KS",
+   "name": "Kansas",
+   "slug": "kansas",
+   "claims": 12
+  },
+  "kentucky.json": {
+   "sha256": "4c3d0fc3f49fd6f33d8a088b0699d9683645bbad16ec536ef91028c67e85169a",
+   "state": "KY",
+   "name": "Kentucky",
+   "slug": "kentucky",
+   "claims": 14
+  },
+  "louisiana.json": {
+   "sha256": "4a535b995606f5b84e7242cbbc49a565f5bdce9e8f7dcb72f7eeba36ea7ab2b1",
+   "state": "LA",
+   "name": "Louisiana",
+   "slug": "louisiana",
+   "claims": 17
+  },
+  "maine.json": {
+   "sha256": "1ebf75e989a8f268c7caa33a8598a98c3df57afc34bd9dccb5bc35d4a0eb9b70",
+   "state": "ME",
+   "name": "Maine",
+   "slug": "maine",
+   "claims": 13
+  },
+  "maryland.json": {
+   "sha256": "526d5afc27661e92fb8dcd0fd3e20061ece97bbfe4f1176119ecbffb8b681e3d",
+   "state": "MD",
+   "name": "Maryland",
+   "slug": "maryland",
+   "claims": 12
+  },
+  "massachusetts.json": {
+   "sha256": "d210e2c4c8236cacdd7051ec52ca9f5471b0082d8be29a0cd6608a70ee0aae8d",
+   "state": "MA",
+   "name": "Massachusetts",
+   "slug": "massachusetts",
+   "claims": 10
+  },
+  "michigan.json": {
+   "sha256": "2c2e5790824933795f0b056b23212ae41823216a4ff1cc0725c63348156bfb45",
+   "state": "MI",
+   "name": "Michigan",
+   "slug": "michigan",
+   "claims": 14
+  },
+  "minnesota.json": {
+   "sha256": "3f0d09ef1bfbabecd0d005644fa24bf231b00c967c8e691822eb02c90f629315",
+   "state": "MN",
+   "name": "Minnesota",
+   "slug": "minnesota",
+   "claims": 12
+  },
+  "mississippi.json": {
+   "sha256": "f7c010936a651bc8c3adcfcd31504a94d1393d65a1cb24b323598460b96972e5",
+   "state": "MS",
+   "name": "Mississippi",
+   "slug": "mississippi",
+   "claims": 13
+  },
+  "missouri.json": {
+   "sha256": "ee781b77e1e43bffc1058861f42e74c919526739b720be29492afe9e99879ab9",
+   "state": "MO",
+   "name": "Missouri",
+   "slug": "missouri",
+   "claims": 13
+  },
+  "montana.json": {
+   "sha256": "037b50e75e489cc33633b7a34941d5ad67c7bb6e2eb81661e83479fa5db806ab",
+   "state": "MT",
+   "name": "Montana",
+   "slug": "montana",
+   "claims": 14
+  },
+  "nebraska.json": {
+   "sha256": "0948f0340270dbd18866ed7353c13e54b05e8c5139f9cc2005e421f5087123b5",
+   "state": "NE",
+   "name": "Nebraska",
+   "slug": "nebraska",
+   "claims": 13
+  },
+  "nevada.json": {
+   "sha256": "210644b5d576bbc540935c2d9f285d5a4d44d16d21218e13e0b2e392c00676e0",
+   "state": "NV",
+   "name": "Nevada",
+   "slug": "nevada",
+   "claims": 12
+  },
+  "new-hampshire.json": {
+   "sha256": "5f652be305c3b442dfc92807a754badaf089e1362fc23ee159567755c06cafa4",
+   "state": "NH",
+   "name": "New Hampshire",
+   "slug": "new-hampshire",
+   "claims": 11
+  },
+  "new-jersey.json": {
+   "sha256": "7fc03e6fe7892af3aab12dd6a2dd7439ae7a765f9c248ca17ca391a64ca82d22",
+   "state": "NJ",
+   "name": "New Jersey",
+   "slug": "new-jersey",
+   "claims": 13
+  },
+  "new-mexico.json": {
+   "sha256": "ce425a53e1c068dfb4f8c754505425fc9fa67adb73162f40ea7b936290e8d651",
+   "state": "NM",
+   "name": "New Mexico",
+   "slug": "new-mexico",
+   "claims": 10
+  },
+  "new-york.json": {
+   "sha256": "a3b68865ea8282a49a03c9ed42cff7b8b051850f2c55e4a8d7a8271b5f8fa8e5",
+   "state": "NY",
+   "name": "New York",
+   "slug": "new-york",
+   "claims": 16
+  },
+  "north-carolina.json": {
+   "sha256": "d5efc094b7d7388d5973feec719214f8589a15f0be7c2259d857a1c1fe64dab1",
+   "state": "NC",
+   "name": "North Carolina",
+   "slug": "north-carolina",
+   "claims": 15
+  },
+  "north-dakota.json": {
+   "sha256": "5095ab66c152713c65bcf461b9316e7340d9e57d4e6f241e3f86db1394c38ca2",
+   "state": "ND",
+   "name": "North Dakota",
+   "slug": "north-dakota",
+   "claims": 10
+  },
+  "ohio.json": {
+   "sha256": "14f72a7b6c4844259f0414f48b0626b4338e5a0a31219e9e81474928beeafb40",
+   "state": "OH",
+   "name": "Ohio",
+   "slug": "ohio",
+   "claims": 13
+  },
+  "oklahoma.json": {
+   "sha256": "6b8b6c10979592901df48926b79a6389012be1eb917d004e2e99738e54390466",
+   "state": "OK",
+   "name": "Oklahoma",
+   "slug": "oklahoma",
+   "claims": 13
+  },
+  "oregon.json": {
+   "sha256": "41eb12f1696d5bd521321e9ebf6ac7b0cc805fdeb0b185ab3afe5bdd394fef85",
+   "state": "OR",
+   "name": "Oregon",
+   "slug": "oregon",
+   "claims": 12
+  },
+  "pennsylvania.json": {
+   "sha256": "aabd87f36a99bdd5459bbb1ac51e8c4ef4e8d04a46269e01bd05ed7e0782fa88",
+   "state": "PA",
+   "name": "Pennsylvania",
+   "slug": "pennsylvania",
+   "claims": 12
+  },
+  "rhode-island.json": {
+   "sha256": "1a0e8ed8fba3d4bc86bc6b98747c8f4c594c5d5186eeec3531cb185d6817e4ba",
+   "state": "RI",
+   "name": "Rhode Island",
+   "slug": "rhode-island",
+   "claims": 12
+  },
+  "south-carolina.json": {
+   "sha256": "2540595ad612bfdb95164a6fdf720246d119d26f176ea2dad642fd0927c561eb",
+   "state": "SC",
+   "name": "South Carolina",
+   "slug": "south-carolina",
+   "claims": 14
+  },
+  "south-dakota.json": {
+   "sha256": "85b70f68358118fce6da8c8191c8e32453e7d428e02262a715a6eae030433db1",
+   "state": "SD",
+   "name": "South Dakota",
+   "slug": "south-dakota",
+   "claims": 13
+  },
+  "tennessee.json": {
+   "sha256": "78704339cbd4fdefa48819381c0647fece81411b57b48235923b16be109d8abf",
+   "state": "TN",
+   "name": "Tennessee",
+   "slug": "tennessee",
+   "claims": 12
+  },
+  "texas.json": {
+   "sha256": "3fc8321454ccf81785fdcaad2155c26b972eeadc50c2b195119825c52186f2a7",
+   "state": "TX",
+   "name": "Texas",
+   "slug": "texas",
+   "claims": 21
+  },
+  "utah.json": {
+   "sha256": "c3979e69bf2856e41f4c1d61a27a5e08234a90ec95fde8b98b008395c7e838b6",
+   "state": "UT",
+   "name": "Utah",
+   "slug": "utah",
+   "claims": 12
+  },
+  "vermont.json": {
+   "sha256": "e9ebe473270ab156d47809481208f9bd9f9911da87c5a8bd41b98f5466512ed9",
+   "state": "VT",
+   "name": "Vermont",
+   "slug": "vermont",
+   "claims": 13
+  },
+  "virginia.json": {
+   "sha256": "c1552d99a41ba002fe149ccdb429e92d9d18bcf103efd1eaac4fde6b92f801d8",
+   "state": "VA",
+   "name": "Virginia",
+   "slug": "virginia",
+   "claims": 13
+  },
+  "washington.json": {
+   "sha256": "9ce3d36fe85e9da69541c37759d49489a1d4761cd3e88e3bb68b71250130afa8",
+   "state": "WA",
+   "name": "Washington",
+   "slug": "washington",
+   "claims": 11
+  },
+  "west-virginia.json": {
+   "sha256": "3cbe13168e2ca54d0a0694d4a411b4f14549eba84bae5dcd6758cd95c944d0da",
+   "state": "WV",
+   "name": "West Virginia",
+   "slug": "west-virginia",
+   "claims": 12
+  },
+  "wisconsin.json": {
+   "sha256": "de54b5d716ddc0f8323e665354e0581522aac54b840d9a39b853724e1cadc4b9",
+   "state": "WI",
+   "name": "Wisconsin",
+   "slug": "wisconsin",
+   "claims": 10
+  },
+  "wyoming.json": {
+   "sha256": "cfa6c9947c9740db8d79a5ad546a2864ce0ec5694b1495f4068452a646a5d956",
+   "state": "WY",
+   "name": "Wyoming",
+   "slug": "wyoming",
+   "claims": 10
+  }
+ },
+ "anchors": {
+  "what": "every claim has an anchor on its state's page equal to its id in lower case",
+  "checked_at": "98419b0",
+  "claims": 686,
+  "with_anchor": 686,
+  "missing": []
+ },
+ "source_lines": {
+  "what": "every source, as ask/render.py shows it, equals its line on the state's page; a live source is a link there and a gone one is not",
+  "checked_at": "98419b0",
+  "sources": 1059,
+  "matching": 1059,
+  "differing": []
+ }
+}

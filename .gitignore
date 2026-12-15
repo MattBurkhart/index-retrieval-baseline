@@ -1,0 +1,25 @@
+# Never committed: anything that holds, or is made from, the text of a test-set question.
+/private/
+
+# The untracked local file that names the owner's clone of ask-the-index and the pinned commit.
+/local.json
+
+# The virtual environment. Nothing is installed outside it.
+/.venv/
+
+# The open embedding model's files, downloaded once and never committed (docs/sources.md, S7).
+/models/
+
+# The files built for the owner to upload by hand. Built from committed files; their hashes are committed.
+/upload/
+
+# Secrets have no place here: no token is ever made for this work.
+.env
+.env.*
+
+# The public version's build folder. Rebuilt whenever it is wanted, and never committed.
+/build_public/
+
+__pycache__/
+*.pyc
+.DS_Store

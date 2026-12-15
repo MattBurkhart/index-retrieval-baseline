@@ -1,0 +1,41 @@
+{
+ "what": "The chunk files, built by baseline/chunks.py from the pinned state files. Never hand-edited.",
+ "slices": {
+  "source_sha256": "4f1183d7bc3e2399881277c3c4ee99d49c5a5768013832ac8f830c44403ffe57",
+  "export_sha256": "2daf0432913fab5aee0b0357afc99fd3cd6f2bc7a4dcb24a9fddd840f2bfddf2",
+  "index_commit": "98419b030db8a7736acd92a6ced6f793e6d2ece5",
+  "data_date": [
+   "2026-12-10"
+  ]
+ },
+ "design": {
+  "claim_text": "Ask's claim_text (ask/prompt.py at ecaba9e), copied in baseline/layout.py",
+  "state_line": "the state's name and code, then a blank line, in front of every chunk",
+  "r2a": {
+   "size": 1000,
+   "overlap": 200
+  },
+  "r2b": {
+   "size": 2000,
+   "overlap": 400
+  },
+  "holds": "a window holds a claim when it has at least half of the claim's characters, or, for a claim longer than the window size, when at least half of the window is that claim's text"
+ },
+ "files": {
+  "r1.jsonl": {
+   "sha256": "774b60a8a5d22cb2d571be3b9c61006a87bd8c10c945de89fff6b4c19019fdd5",
+   "rows": 686,
+   "chars": 507762
+  },
+  "r2a.jsonl": {
+   "sha256": "4e69103be3f39f03183e5ee7673dd08923bce891b21eb9d1c79f2c56b4f1c5e2",
+   "rows": 634,
+   "chars": 624813
+  },
+  "r2b.jsonl": {
+   "sha256": "b6bfcb66362959d6235bb4f2c50d2b665e8f26f0467d1e5e3fa28bc8e7bb4373",
+   "rows": 324,
+   "chars": 612608
+  }
+ }
+}

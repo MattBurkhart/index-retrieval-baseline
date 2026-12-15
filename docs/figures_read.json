@@ -1,0 +1,304 @@
+{
+ "what": "Every passage of the public version's Markdown files, the README apart, that names Databricks or Genie and holds a figure, with the reason the figure is not one that came out of Databricks. The README may hold no such passage at all. A passage is held here by its SHA-256, so one that is new or changed fails the test until it is read again. The file and line are for the reader, and are not checked.",
+ "read": "By the session that cut the public version, on 14 December 2026, for the research chat to read.",
+ "reasons": {
+  "step": "a cell's or a step's number, or the notebook's own setting",
+  "section": "the number of a section or an item, in this repository's documents or in a page they cite",
+  "count": "this repository's own count: of claims, chunks, questions, columns or files, or a file's size",
+  "page": "a figure or a name a public page gives, or the time the page was read, set down with the page"
+ },
+ "count": 29,
+ "passages": [
+  {
+   "file": "docs/genie_instructions.md",
+   "line": 6,
+   "starts": "**No session has opened Genie.** The owner set the agent up ",
+   "figures": "section 4 of this file; S11 of docs/sources.md",
+   "reasons": [
+    "section"
+   ],
+   "sha256": "654085cdbd70904530c4ed94b00b27ef0ae4cad88d226fac26ec9a3ef41109f9"
+  },
+  {
+   "file": "docs/genie_instructions.md",
+   "line": 46,
+   "starts": "The page on tuning an agent says general text instructions a",
+   "figures": "the notebook's cell 4b",
+   "reasons": [
+    "step"
+   ],
+   "sha256": "f617bfd7f2b9bb2d2d3f69ad94add49bb293e346cc48a417d1704eabd4d087f2"
+  },
+  {
+   "file": "docs/runbook.md",
+   "line": 127,
+   "starts": "| `claims.jsonl` | about 0.9 MB | the 686 public claims, one",
+   "figures": "the size of this repository's own upload file; its 686 claims",
+   "reasons": [
+    "count"
+   ],
+   "sha256": "083684821a6855666ea004b4358eae5500ed2ebf9b293eabf00c9af3274feae3"
+  },
+  {
+   "file": "docs/runbook.md",
+   "line": 130,
+   "starts": "The 38 made-up questions have been read by the research chat",
+   "figures": "the 38 made-up questions",
+   "reasons": [
+    "count"
+   ],
+   "sha256": "e41cfb1999ecfb0eda697949ce9c32c248637f7dcf09169fcfb53fae0fbfadbb"
+  },
+  {
+   "file": "docs/runbook.md",
+   "line": 165,
+   "starts": "| 4b | Makes the table of public claims for Genie, in `works",
+   "figures": "the notebook's cell 4b",
+   "reasons": [
+    "step"
+   ],
+   "sha256": "72320aeb21dad7f1299b2c22719ff9aaced3493928df6ff019acf95c2a0cf4d1"
+  },
+  {
+   "file": "docs/runbook.md",
+   "line": 169,
+   "starts": "| 8 | Looks for a hosted embedding model among the serving e",
+   "figures": "the notebook's cell 8",
+   "reasons": [
+    "step"
+   ],
+   "sha256": "5f4721e4c162794176e9a31a152f4f169ae95e0e12babfb237ee2bb4c3af4681"
+  },
+  {
+   "file": "docs/runbook.md",
+   "line": 170,
+   "starts": "| 9 | Searches that index with the 38 questions as text: pla",
+   "figures": "the notebook's cells 9, 8 and 12; the 38 made-up questions",
+   "reasons": [
+    "step",
+    "count"
+   ],
+   "sha256": "a33eab43191d31c869e6700867a372013f250f00424bab8ef0efe7a3794cb915"
+  },
+  {
+   "file": "docs/runbook.md",
+   "line": 172,
+   "starts": "| 11 | Compares Databricks' ranking with exact search on the",
+   "figures": "the notebook's cell 11",
+   "reasons": [
+    "step"
+   ],
+   "sha256": "eb05f6305cb704fa757ce9d851f0939dfeefc8b9292354eb9f7eaaa5ff51230e"
+  },
+  {
+   "file": "docs/runbook.md",
+   "line": 222,
+   "starts": "Give `RUN_ID` a new name in cell 2 and run from cell 1. Ever",
+   "figures": "the notebook's cells 2, 1 and 3",
+   "reasons": [
+    "step"
+   ],
+   "sha256": "481db5596e62610812a6572e17cfa3ba6bcd379ee95d2a919f42b56b2129aa86"
+  },
+  {
+   "file": "docs/runbook.md",
+   "line": 230,
+   "starts": "The table for Genie is made by cell 4b. Setting up the agent",
+   "figures": "the notebook's cell 4b",
+   "reasons": [
+    "step"
+   ],
+   "sha256": "79bef89e0b085c79152f14e7ce6dd7f241da896b3878d662b9b0a21210ac125f"
+  },
+  {
+   "file": "docs/runbook.md",
+   "line": 233,
+   "starts": "- **Genie Agents is offered on Free Edition.** The pages had",
+   "figures": "S11 and S12 of docs/sources.md",
+   "reasons": [
+    "section"
+   ],
+   "sha256": "6f9d530bc24d539073b0f56184b01ace6b347b2600ed613f55095f1acf1d3c07"
+  },
+  {
+   "file": "docs/runbook.md",
+   "line": 236,
+   "starts": "- **Where the instructions go: Configure, then Instructions,",
+   "figures": "section 2 of docs/genie_instructions.md",
+   "reasons": [
+    "section"
+   ],
+   "sha256": "e1702fd3e2c301bb29e46a41ed6a886cfdff7296dc74ba459918ad1d2952518e"
+  },
+  {
+   "file": "docs/runbook.md",
+   "line": 250,
+   "starts": "- To remove everything, set `TEAR_DOWN = True` in cell 2, ru",
+   "figures": "the notebook's cells 2, 1 to 5, 13 and 3 to 5",
+   "reasons": [
+    "step"
+   ],
+   "sha256": "75ee9677d680378545d7d48110be6e161bfad18411f38c01ebb95da92d9ced20"
+  },
+  {
+   "file": "docs/sources.md",
+   "line": 6,
+   "starts": "**How this file records a page.** Each page was read in full",
+   "figures": "S5.4 and S1.11 of this file",
+   "reasons": [
+    "section"
+   ],
+   "sha256": "f57c390ace8c9e7afeb3858deadc7dc0563ac2278e8f0a5355690bb824c07733"
+  },
+  {
+   "file": "docs/sources.md",
+   "line": 139,
+   "starts": "16. **The Python client's reference** (`https://api-docs.dat",
+   "figures": "item 15 of this file's own list",
+   "reasons": [
+    "section"
+   ],
+   "sha256": "7dab151f6a27222a9b37694ca0d56b5f291c84123d852a698f5edac247028020"
+  },
+  {
+   "file": "docs/sources.md",
+   "line": 167,
+   "starts": "2. **Content has no privacy** (terms, 4). The service runs i",
+   "figures": "section 4 of the terms the passage cites",
+   "reasons": [
+    "section"
+   ],
+   "sha256": "de63ee19a2ed52f30fc2c674a739ebbe07f078976a2863f05bf3e005f557e609"
+  },
+  {
+   "file": "docs/sources.md",
+   "line": 170,
+   "starts": "3. **A licence over content** (terms, 6). The user grants Da",
+   "figures": "section 6 of the terms the passage cites",
+   "reasons": [
+    "section"
+   ],
+   "sha256": "2ebdeb90fddefff19670fcb277be633feb1fb5e931f0dcbacaf3920cffd32b0a"
+  },
+  {
+   "file": "docs/sources.md",
+   "line": 180,
+   "starts": "8. Databricks may end the service or delete content at any t",
+   "figures": "section 8 of the terms the passage cites",
+   "reasons": [
+    "section"
+   ],
+   "sha256": "80289b0d542136ce5727fe5f6d3f0c31e5eb8aafe59573ab7e5672ba922ebb69"
+  },
+  {
+   "file": "docs/sources.md",
+   "line": 190,
+   "starts": "| `databricks-qwen3-embedding-0-6b` | Public Preview | up to",
+   "figures": "the dimensions and the token limit the model's public page gives",
+   "reasons": [
+    "page"
+   ],
+   "sha256": "7be1ff944dd1fc48de188a657afdab337c39fde1e57aa65a330939fc461a8e4a"
+  },
+  {
+   "file": "docs/sources.md",
+   "line": 191,
+   "starts": "| `databricks-gte-large-en` | no preview mark | 1,024 | 8,19",
+   "figures": "the dimensions and the token limit the model's public page gives",
+   "reasons": [
+    "page"
+   ],
+   "sha256": "c265078b62dec9286682af52dfbbde5cddeca4b680c0bcbf85774279f7d5efbd"
+  },
+  {
+   "file": "docs/sources.md",
+   "line": 192,
+   "starts": "| `databricks-bge-large-en` | no preview mark | 1,024 | 512 ",
+   "figures": "the dimensions and the token limit the model's public page gives",
+   "reasons": [
+    "page"
+   ],
+   "sha256": "3b48d063d1f1c7162dd89f290344edcc6c1fc2f84e257bd73af6c1fae4261358"
+  },
+  {
+   "file": "docs/sources.md",
+   "line": 228,
+   "starts": "7. **Not established:** that this open release and Databrick",
+   "figures": "S6 of this file",
+   "reasons": [
+    "section"
+   ],
+   "sha256": "bfe2e6d3f605016df68ce4703ca49537e75ca7fa1908cf1e0164c135ca1d89f6"
+  },
+  {
+   "file": "docs/sources.md",
+   "line": 233,
+   "starts": "`https://docs.databricks.com/api/workspace/vectorsearchindex",
+   "figures": "the time the page was read",
+   "reasons": [
+    "page"
+   ],
+   "sha256": "f04345cd40541b7ab806fea065c6f747ed5a144072a9b6bfca776ce807f2eb85"
+  },
+  {
+   "file": "docs/sources.md",
+   "line": 262,
+   "starts": "`https://docs.databricks.com/api/workspace/pipelines/get` (t",
+   "figures": "the time the page was read",
+   "reasons": [
+    "page"
+   ],
+   "sha256": "bd80e5809d41dcb21e3ca0840619977b161e548c74c24fd1ea93662f2dcf1d61"
+  },
+  {
+   "file": "docs/sources.md",
+   "line": 288,
+   "starts": "- `https://docs.databricks.com/aws/en/machine-learning/found",
+   "figures": "S6 of this file",
+   "reasons": [
+    "section"
+   ],
+   "sha256": "8ad4eb1c46231760b24234c25b33a2a22ecb37b75c6af654931be3acbb0a4c0f"
+  },
+  {
+   "file": "docs/sources.md",
+   "line": 303,
+   "starts": "| Qwen3-Embedding-0.6B (Public Preview) | `system.ai.qwen3-e",
+   "figures": "the model's name, as its public page gives it",
+   "reasons": [
+    "page"
+   ],
+   "sha256": "2b8ea32c05f3728b2a6b772e05090834ea451b252a3f2eaef6ffa610618f81a4"
+  },
+  {
+   "file": "docs/sources.md",
+   "line": 330,
+   "starts": "## S11. Genie Agents",
+   "figures": "the heading's own number, S11",
+   "reasons": [
+    "section"
+   ],
+   "sha256": "adb3917c364d50452dc7ee42f847520e813b53ad5a324e8f917cf81f39de2f89"
+  },
+  {
+   "file": "docs/sources.md",
+   "line": 357,
+   "starts": "9. **Not established:** that a Free Edition workspace offers",
+   "figures": "S1.9 and S1.11 of this file",
+   "reasons": [
+    "section"
+   ],
+   "sha256": "921210ecc4525980260f5af2ffc3646bcef0343bbb0bb36582fa1f9cedcf1da4"
+  },
+  {
+   "file": "docs/sources.md",
+   "line": 393,
+   "starts": "| 75 queries within fair use | **Not put to the test:** no t",
+   "figures": "the 75 cases of the test set, as the brief's open point named them; the 38 made-up questions",
+   "reasons": [
+    "count"
+   ],
+   "sha256": "c83eb728db2f7172c68a9c0f95fac17e12bf81fa49b14e775584f26616ac7f47"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "what": "The chunks' vectors, made by baseline/embed.py with the open model. Committed as made; never hand-edited. A row is a chunk, in its chunk file's row order.",
+ "model": {
+  "repository": "Qwen/Qwen3-Embedding-0.6B",
+  "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+  "weights_sha256": "0437e45c94563b09e13cb7a64478fc406947a93cb34a7e05870fc8dcd48e23fd",
+  "licence": "Apache-2.0 (docs/sources.md, S7)"
+ },
+ "format": "little-endian float32, rows of 1,024 numbers, no header",
+ "normalized": "each vector has length 1, so the dot product is the cosine",
+ "documents": "embedded as they are, with no instruction",
+ "query_prompt": "Instruct: Given a web search query, retrieve relevant passages that answer the query\nQuery:",
+ "max_tokens": 8192,
+ "batch": 8,
+ "device": "cpu",
+ "arithmetic": "float32 (the stored 16-bit weights, widened)",
+ "libraries": {
+  "python": "3.13.17",
+  "torch": "2.15.0",
+  "sentence_transformers": "6.3.0",
+  "transformers": "5.27.1",
+  "numpy": "2.5.5"
+ },
+ "files": {
+  "r1.f32": {
+   "sha256": "61ae62c69a452e266d9ee5e8d0d719a0622d7102a3d0b0b7e4a14d55642ccd98",
+   "rows": 686,
+   "dim": 1024,
+   "chunk_file": "r1.jsonl",
+   "chunk_file_sha256": "774b60a8a5d22cb2d571be3b9c61006a87bd8c10c945de89fff6b4c19019fdd5",
+   "tokens": {
+    "min": 36,
+    "max": 1880,
+    "total": 151921
+   },
+   "norm": {
+    "min": 1.0,
+    "max": 1.0
+   },
+   "rows_nearest_to_themselves": 686
+  },
+  "r2a.f32": {
+   "sha256": "66a11ff664c63692e55fb996bca5c1d25b94e24d11042602ec56111838bb2863",
+   "rows": 634,
+   "dim": 1024,
+   "chunk_file": "r2a.jsonl",
+   "chunk_file_sha256": "4e69103be3f39f03183e5ee7673dd08923bce891b21eb9d1c79f2c56b4f1c5e2",
+   "tokens": {
+    "min": 65,
+    "max": 417,
+    "total": 187014
+   },
+   "norm": {
+    "min": 1.0,
+    "max": 1.0
+   },
+   "rows_nearest_to_themselves": 634
+  },
+  "r2b.f32": {
+   "sha256": "33ec87ee2c6c99545752f37cabd171118f4f702f48fb42fb23697294be4dc923",
+   "rows": 324,
+   "dim": 1024,
+   "chunk_file": "r2b.jsonl",
+   "chunk_file_sha256": "b6bfcb66362959d6235bb4f2c50d2b665e8f26f0467d1e5e3fa28bc8e7bb4373",
+   "tokens": {
+    "min": 130,
+    "max": 760,
+    "total": 182680
+   },
+   "norm": {
+    "min": 1.0,
+    "max": 1.0
+   },
+   "rows_nearest_to_themselves": 324
+  }
+ }
+}

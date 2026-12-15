@@ -1,0 +1,726 @@
+{
+ "R0": {
+  "cases": 35,
+  "groups": 40,
+  "groups_met": 35,
+  "cases_complete": 31,
+  "branches": {
+   "no state found": 4,
+   "one state": 29,
+   "two states": 4,
+   "more than two states": 1
+  },
+  "context_claims": {
+   "min": 0,
+   "median": 13.0,
+   "mean": 13.1,
+   "max": 28
+  },
+  "context_chars": {
+   "min": 0,
+   "median": 9580.0,
+   "mean": 9528.3,
+   "max": 21442
+  },
+  "sent_chars": {
+   "min": 0,
+   "median": 9472.5,
+   "mean": 9437.3,
+   "max": 21314
+  },
+  "by_kind": {
+   "one_state": {
+    "cases": 27,
+    "groups": 27,
+    "groups_met": 27,
+    "cases_complete": 27
+   },
+   "two_states": {
+    "cases": 4,
+    "groups": 8,
+    "groups_met": 8,
+    "cases_complete": 4
+   },
+   "no_state_named": {
+    "cases": 3,
+    "groups": 3,
+    "groups_met": 0,
+    "cases_complete": 0
+   },
+   "three_states": {
+    "cases": 1,
+    "groups": 2,
+    "groups_met": 0,
+    "cases_complete": 0
+   }
+  }
+ },
+ "R1": {
+  "at": {
+   "5": {
+    "cases": 35,
+    "groups": 40,
+    "groups_met": 33,
+    "cases_complete": 28,
+    "context_chars": {
+     "min": 1820,
+     "median": 3958.0,
+     "mean": 3980.1,
+     "max": 6877
+    },
+    "context_claims": {
+     "min": 5,
+     "median": 5.0,
+     "mean": 5.0,
+     "max": 5
+    }
+   },
+   "10": {
+    "cases": 35,
+    "groups": 40,
+    "groups_met": 36,
+    "cases_complete": 31,
+    "context_chars": {
+     "min": 3682,
+     "median": 8074.5,
+     "mean": 8197.3,
+     "max": 12841
+    },
+    "context_claims": {
+     "min": 10,
+     "median": 10.0,
+     "mean": 10.0,
+     "max": 10
+    }
+   },
+   "20": {
+    "cases": 35,
+    "groups": 40,
+    "groups_met": 36,
+    "cases_complete": 31,
+    "context_chars": {
+     "min": 6746,
+     "median": 16787.0,
+     "mean": 17045.6,
+     "max": 26090
+    },
+    "context_claims": {
+     "min": 20,
+     "median": 20.0,
+     "mean": 20.0,
+     "max": 20
+    }
+   }
+  },
+  "by_kind": {
+   "5": {
+    "one_state": {
+     "cases": 27,
+     "groups": 27,
+     "groups_met": 22,
+     "cases_complete": 22
+    },
+    "two_states": {
+     "cases": 4,
+     "groups": 8,
+     "groups_met": 7,
+     "cases_complete": 3
+    },
+    "no_state_named": {
+     "cases": 3,
+     "groups": 3,
+     "groups_met": 3,
+     "cases_complete": 3
+    },
+    "three_states": {
+     "cases": 1,
+     "groups": 2,
+     "groups_met": 1,
+     "cases_complete": 0
+    }
+   },
+   "10": {
+    "one_state": {
+     "cases": 27,
+     "groups": 27,
+     "groups_met": 24,
+     "cases_complete": 24
+    },
+    "two_states": {
+     "cases": 4,
+     "groups": 8,
+     "groups_met": 8,
+     "cases_complete": 4
+    },
+    "no_state_named": {
+     "cases": 3,
+     "groups": 3,
+     "groups_met": 3,
+     "cases_complete": 3
+    },
+    "three_states": {
+     "cases": 1,
+     "groups": 2,
+     "groups_met": 1,
+     "cases_complete": 0
+    }
+   },
+   "20": {
+    "one_state": {
+     "cases": 27,
+     "groups": 27,
+     "groups_met": 24,
+     "cases_complete": 24
+    },
+    "two_states": {
+     "cases": 4,
+     "groups": 8,
+     "groups_met": 8,
+     "cases_complete": 4
+    },
+    "no_state_named": {
+     "cases": 3,
+     "groups": 3,
+     "groups_met": 3,
+     "cases_complete": 3
+    },
+    "three_states": {
+     "cases": 1,
+     "groups": 2,
+     "groups_met": 1,
+     "cases_complete": 0
+    }
+   }
+  },
+  "first_needed": {
+   "cases": 35,
+   "at_1": 22,
+   "within_3": 28,
+   "within_5": 30,
+   "within_10": 32,
+   "within_20": 32,
+   "not_in_20": 3,
+   "median_of_found": 1.0
+  },
+  "top_score": {
+   "no_group": {
+    "n": 3,
+    "min": 7.726765,
+    "q1": 9.60981,
+    "median": 11.492855,
+    "q3": 11.509367,
+    "max": 11.525878
+   },
+   "with_group": {
+    "n": 35,
+    "min": 13.004776,
+    "q1": 17.811909,
+    "median": 20.729527,
+    "q3": 25.15068,
+    "max": 38.937809
+   },
+   "cases_with_no_result": 0
+  }
+ },
+ "R2a": {
+  "at": {
+   "5": {
+    "cases": 35,
+    "groups": 40,
+    "groups_met": 31,
+    "cases_complete": 27,
+    "context_chars": {
+     "min": 4559,
+     "median": 5078.5,
+     "mean": 5047.4,
+     "max": 5123
+    },
+    "context_claims": {
+     "min": 3,
+     "median": 8.5,
+     "mean": 8.2,
+     "max": 18
+    }
+   },
+   "10": {
+    "cases": 35,
+    "groups": 40,
+    "groups_met": 32,
+    "cases_complete": 28,
+    "context_chars": {
+     "min": 8815,
+     "median": 10133.5,
+     "mean": 9966.2,
+     "max": 10184
+    },
+    "context_claims": {
+     "min": 8,
+     "median": 14.0,
+     "mean": 15.2,
+     "max": 32
+    }
+   },
+   "20": {
+    "cases": 35,
+    "groups": 40,
+    "groups_met": 36,
+    "cases_complete": 31,
+    "context_chars": {
+     "min": 17701,
+     "median": 20090.5,
+     "mean": 19934.2,
+     "max": 20333
+    },
+    "context_claims": {
+     "min": 19,
+     "median": 29.0,
+     "mean": 30.1,
+     "max": 62
+    }
+   }
+  },
+  "by_kind": {
+   "5": {
+    "one_state": {
+     "cases": 27,
+     "groups": 27,
+     "groups_met": 22,
+     "cases_complete": 22
+    },
+    "two_states": {
+     "cases": 4,
+     "groups": 8,
+     "groups_met": 5,
+     "cases_complete": 2
+    },
+    "no_state_named": {
+     "cases": 3,
+     "groups": 3,
+     "groups_met": 3,
+     "cases_complete": 3
+    },
+    "three_states": {
+     "cases": 1,
+     "groups": 2,
+     "groups_met": 1,
+     "cases_complete": 0
+    }
+   },
+   "10": {
+    "one_state": {
+     "cases": 27,
+     "groups": 27,
+     "groups_met": 23,
+     "cases_complete": 23
+    },
+    "two_states": {
+     "cases": 4,
+     "groups": 8,
+     "groups_met": 5,
+     "cases_complete": 2
+    },
+    "no_state_named": {
+     "cases": 3,
+     "groups": 3,
+     "groups_met": 3,
+     "cases_complete": 3
+    },
+    "three_states": {
+     "cases": 1,
+     "groups": 2,
+     "groups_met": 1,
+     "cases_complete": 0
+    }
+   },
+   "20": {
+    "one_state": {
+     "cases": 27,
+     "groups": 27,
+     "groups_met": 25,
+     "cases_complete": 25
+    },
+    "two_states": {
+     "cases": 4,
+     "groups": 8,
+     "groups_met": 7,
+     "cases_complete": 3
+    },
+    "no_state_named": {
+     "cases": 3,
+     "groups": 3,
+     "groups_met": 3,
+     "cases_complete": 3
+    },
+    "three_states": {
+     "cases": 1,
+     "groups": 2,
+     "groups_met": 1,
+     "cases_complete": 0
+    }
+   }
+  },
+  "first_needed": {
+   "cases": 35,
+   "at_1": 20,
+   "within_3": 26,
+   "within_5": 29,
+   "within_10": 30,
+   "within_20": 33,
+   "not_in_20": 2,
+   "median_of_found": 1
+  },
+  "top_score": {
+   "no_group": {
+    "n": 3,
+    "min": 8.932954,
+    "q1": 9.46471,
+    "median": 9.996465,
+    "q3": 10.712632,
+    "max": 11.428798
+   },
+   "with_group": {
+    "n": 35,
+    "min": 13.122632,
+    "q1": 15.629993,
+    "median": 18.331081,
+    "q3": 21.510401,
+    "max": 36.334853
+   },
+   "cases_with_no_result": 0
+  }
+ },
+ "R2b": {
+  "at": {
+   "5": {
+    "cases": 35,
+    "groups": 40,
+    "groups_met": 34,
+    "cases_complete": 29,
+    "context_chars": {
+     "min": 7860,
+     "median": 9890.0,
+     "mean": 9651.1,
+     "max": 10092
+    },
+    "context_claims": {
+     "min": 6,
+     "median": 13.0,
+     "mean": 14.2,
+     "max": 26
+    }
+   },
+   "10": {
+    "cases": 35,
+    "groups": 40,
+    "groups_met": 37,
+    "cases_complete": 32,
+    "context_chars": {
+     "min": 15881,
+     "median": 19526.0,
+     "mean": 19304.8,
+     "max": 20168
+    },
+    "context_claims": {
+     "min": 19,
+     "median": 27.0,
+     "mean": 27.8,
+     "max": 50
+    }
+   },
+   "20": {
+    "cases": 35,
+    "groups": 40,
+    "groups_met": 37,
+    "cases_complete": 32,
+    "context_chars": {
+     "min": 31603,
+     "median": 38825.0,
+     "mean": 38293.1,
+     "max": 40148
+    },
+    "context_claims": {
+     "min": 40,
+     "median": 53.0,
+     "mean": 55.1,
+     "max": 91
+    }
+   }
+  },
+  "by_kind": {
+   "5": {
+    "one_state": {
+     "cases": 27,
+     "groups": 27,
+     "groups_met": 24,
+     "cases_complete": 24
+    },
+    "two_states": {
+     "cases": 4,
+     "groups": 8,
+     "groups_met": 6,
+     "cases_complete": 2
+    },
+    "no_state_named": {
+     "cases": 3,
+     "groups": 3,
+     "groups_met": 3,
+     "cases_complete": 3
+    },
+    "three_states": {
+     "cases": 1,
+     "groups": 2,
+     "groups_met": 1,
+     "cases_complete": 0
+    }
+   },
+   "10": {
+    "one_state": {
+     "cases": 27,
+     "groups": 27,
+     "groups_met": 25,
+     "cases_complete": 25
+    },
+    "two_states": {
+     "cases": 4,
+     "groups": 8,
+     "groups_met": 8,
+     "cases_complete": 4
+    },
+    "no_state_named": {
+     "cases": 3,
+     "groups": 3,
+     "groups_met": 3,
+     "cases_complete": 3
+    },
+    "three_states": {
+     "cases": 1,
+     "groups": 2,
+     "groups_met": 1,
+     "cases_complete": 0
+    }
+   },
+   "20": {
+    "one_state": {
+     "cases": 27,
+     "groups": 27,
+     "groups_met": 25,
+     "cases_complete": 25
+    },
+    "two_states": {
+     "cases": 4,
+     "groups": 8,
+     "groups_met": 8,
+     "cases_complete": 4
+    },
+    "no_state_named": {
+     "cases": 3,
+     "groups": 3,
+     "groups_met": 3,
+     "cases_complete": 3
+    },
+    "three_states": {
+     "cases": 1,
+     "groups": 2,
+     "groups_met": 1,
+     "cases_complete": 0
+    }
+   }
+  },
+  "first_needed": {
+   "cases": 35,
+   "at_1": 23,
+   "within_3": 30,
+   "within_5": 32,
+   "within_10": 33,
+   "within_20": 33,
+   "not_in_20": 2,
+   "median_of_found": 1
+  },
+  "top_score": {
+   "no_group": {
+    "n": 3,
+    "min": 7.29262,
+    "q1": 8.272488,
+    "median": 9.252356,
+    "q3": 9.755795,
+    "max": 10.259233
+   },
+   "with_group": {
+    "n": 35,
+    "min": 9.956895,
+    "q1": 13.897452,
+    "median": 17.168855,
+    "q3": 19.309908,
+    "max": 32.120059
+   },
+   "cases_with_no_result": 0
+  }
+ },
+ "R3": {
+  "at": {
+   "5": {
+    "cases": 35,
+    "groups": 40,
+    "groups_met": 36,
+    "cases_complete": 31,
+    "context_chars": {
+     "min": 1719,
+     "median": 4102.5,
+     "mean": 4282.7,
+     "max": 6885
+    },
+    "context_claims": {
+     "min": 5,
+     "median": 5.0,
+     "mean": 5.0,
+     "max": 5
+    }
+   },
+   "10": {
+    "cases": 35,
+    "groups": 40,
+    "groups_met": 40,
+    "cases_complete": 35,
+    "context_chars": {
+     "min": 4522,
+     "median": 7307.0,
+     "mean": 7696.9,
+     "max": 13992
+    },
+    "context_claims": {
+     "min": 10,
+     "median": 10.0,
+     "mean": 10.0,
+     "max": 10
+    }
+   },
+   "20": {
+    "cases": 35,
+    "groups": 40,
+    "groups_met": 40,
+    "cases_complete": 35,
+    "context_chars": {
+     "min": 4522,
+     "median": 10716.0,
+     "mean": 11503.1,
+     "max": 25751
+    },
+    "context_claims": {
+     "min": 10,
+     "median": 14.0,
+     "mean": 15.2,
+     "max": 20
+    }
+   }
+  },
+  "by_kind": {
+   "5": {
+    "one_state": {
+     "cases": 27,
+     "groups": 27,
+     "groups_met": 25,
+     "cases_complete": 25
+    },
+    "two_states": {
+     "cases": 4,
+     "groups": 8,
+     "groups_met": 7,
+     "cases_complete": 3
+    },
+    "no_state_named": {
+     "cases": 3,
+     "groups": 3,
+     "groups_met": 3,
+     "cases_complete": 3
+    },
+    "three_states": {
+     "cases": 1,
+     "groups": 2,
+     "groups_met": 1,
+     "cases_complete": 0
+    }
+   },
+   "10": {
+    "one_state": {
+     "cases": 27,
+     "groups": 27,
+     "groups_met": 27,
+     "cases_complete": 27
+    },
+    "two_states": {
+     "cases": 4,
+     "groups": 8,
+     "groups_met": 8,
+     "cases_complete": 4
+    },
+    "no_state_named": {
+     "cases": 3,
+     "groups": 3,
+     "groups_met": 3,
+     "cases_complete": 3
+    },
+    "three_states": {
+     "cases": 1,
+     "groups": 2,
+     "groups_met": 2,
+     "cases_complete": 1
+    }
+   },
+   "20": {
+    "one_state": {
+     "cases": 27,
+     "groups": 27,
+     "groups_met": 27,
+     "cases_complete": 27
+    },
+    "two_states": {
+     "cases": 4,
+     "groups": 8,
+     "groups_met": 8,
+     "cases_complete": 4
+    },
+    "no_state_named": {
+     "cases": 3,
+     "groups": 3,
+     "groups_met": 3,
+     "cases_complete": 3
+    },
+    "three_states": {
+     "cases": 1,
+     "groups": 2,
+     "groups_met": 2,
+     "cases_complete": 1
+    }
+   }
+  },
+  "first_needed": {
+   "cases": 35,
+   "at_1": 25,
+   "within_3": 30,
+   "within_5": 33,
+   "within_10": 35,
+   "within_20": 35,
+   "not_in_20": 0,
+   "median_of_found": 1
+  },
+  "top_score": {
+   "no_group": {
+    "n": 3,
+    "min": 7.726765,
+    "q1": 9.60981,
+    "median": 11.492855,
+    "q3": 11.509367,
+    "max": 11.525878
+   },
+   "with_group": {
+    "n": 35,
+    "min": 10.917479,
+    "q1": 16.704833,
+    "median": 20.729527,
+    "q3": 24.665588,
+    "max": 38.937809
+   },
+   "cases_with_no_result": 0
+  }
+ }
+}

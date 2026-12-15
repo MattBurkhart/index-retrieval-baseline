@@ -1,0 +1,4 @@
+{
+ "what": "This marks the public version of the retrieval baseline. It is an export of a private working repository, and only that repository's export tool writes this file. A check that needs a file kept private sees it, says it was skipped, and says why.",
+ "see": "README.md, under \"What isn't here, and why\""
+}
