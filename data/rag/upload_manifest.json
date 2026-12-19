@@ -1,0 +1,50 @@
+{
+ "what": "The files built by baseline/rag/upload.py for the owner to upload by hand, for the refresh. Public data only: the refreshed chunks with their vectors, the made-up public questions, the refreshed claims as a table, and the 51 refreshed state files as one bundle. Nothing made from the test set.",
+ "slices_source_sha256": "a401e89aa34d70417f7e0de076866fcd4699b0860576c354226e6832037874db",
+ "files": {
+  "claims.jsonl": {
+   "sha256": "7260ff86f7870764148b8ee4592a01e9416e71125c10b43aa24e7a42c07f71a9",
+   "bytes": 911730,
+   "rows": 686
+  },
+  "claims_columns.json": {
+   "sha256": "3020ee87a09b0db6039042650f7e946d101744075ba5daea5dcfd22da046a094",
+   "bytes": 7247
+  },
+  "local_exact.jsonl": {
+   "sha256": "607d8607c93ce0aec0b476a6ad803efd205aaae6e1f052bab38eab1a2a024825",
+   "bytes": 66087,
+   "rows": 152
+  },
+  "public_query_vectors.jsonl": {
+   "sha256": "5881acf468bb1516908e3401245d208cdeaf3050e13ee16186603ef8ce4a4451",
+   "bytes": 533497,
+   "rows": 38
+  },
+  "public_questions.jsonl": {
+   "sha256": "acef303ba870f14cbecc743eaba952b547a0c2f26d9c6b1340ce98e70ecc32b8",
+   "bytes": 4957,
+   "rows": 38
+  },
+  "r1.jsonl": {
+   "sha256": "411f529f8aa3164f87409fe9e127e1e95c41ddfcc3efada2e780ea7246a93fc2",
+   "bytes": 10254529,
+   "rows": 686
+  },
+  "r2a.jsonl": {
+   "sha256": "3c934412318c9f4eb2217ef2cf42efdadab47c90b1dfe35e68234985d71ca69a",
+   "bytes": 9668172,
+   "rows": 636
+  },
+  "r2b.jsonl": {
+   "sha256": "ecf558076212eff8e341e65f005453c252f83a9fd2604a8b634aeca758f62145",
+   "bytes": 5245063,
+   "rows": 325
+  },
+  "state_files.jsonl": {
+   "sha256": "cb99ae28a003deba97e2ea75d9b34fcb62a12cdc9226d2b70c507b827d94562b",
+   "bytes": 1305177,
+   "rows": 52
+  }
+ }
+}

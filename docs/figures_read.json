@@ -1,13 +1,13 @@
 {
  "what": "Every passage of the public version's Markdown files, the README apart, that names Databricks or Genie and holds a figure, with the reason the figure is not one that came out of Databricks. The README may hold no such passage at all. A passage is held here by its SHA-256, so one that is new or changed fails the test until it is read again. The file and line are for the reader, and are not checked.",
- "read": "By the session that cut the public version, on 14 December 2026, for the research chat to read.",
+ "read": "By the session that cut the public version, on 14 December 2026, for the research chat to read. The passages of S13 to S20 of docs/sources.md were added by the session that planned the answering notebook, on 16 December 2026, for the research chat to read. The passages of S14.8 and S21.3 of docs/sources.md were added by the session of the answering notebook's stop 3a, on 18 December 2026, for the research chat to read.",
  "reasons": {
   "step": "a cell's or a step's number, or the notebook's own setting",
   "section": "the number of a section or an item, in this repository's documents or in a page they cite",
   "count": "this repository's own count: of claims, chunks, questions, columns or files, or a file's size",
   "page": "a figure or a name a public page gives, or the time the page was read, set down with the page"
  },
- "count": 29,
+ "count": 41,
  "passages": [
   {
    "file": "docs/genie_instructions.md",
@@ -152,7 +152,7 @@
   },
   {
    "file": "docs/sources.md",
-   "line": 139,
+   "line": 144,
    "starts": "16. **The Python client's reference** (`https://api-docs.dat",
    "figures": "item 15 of this file's own list",
    "reasons": [
@@ -162,7 +162,7 @@
   },
   {
    "file": "docs/sources.md",
-   "line": 167,
+   "line": 172,
    "starts": "2. **Content has no privacy** (terms, 4). The service runs i",
    "figures": "section 4 of the terms the passage cites",
    "reasons": [
@@ -172,7 +172,7 @@
   },
   {
    "file": "docs/sources.md",
-   "line": 170,
+   "line": 175,
    "starts": "3. **A licence over content** (terms, 6). The user grants Da",
    "figures": "section 6 of the terms the passage cites",
    "reasons": [
@@ -182,7 +182,7 @@
   },
   {
    "file": "docs/sources.md",
-   "line": 180,
+   "line": 185,
    "starts": "8. Databricks may end the service or delete content at any t",
    "figures": "section 8 of the terms the passage cites",
    "reasons": [
@@ -192,7 +192,7 @@
   },
   {
    "file": "docs/sources.md",
-   "line": 190,
+   "line": 195,
    "starts": "| `databricks-qwen3-embedding-0-6b` | Public Preview | up to",
    "figures": "the dimensions and the token limit the model's public page gives",
    "reasons": [
@@ -202,7 +202,7 @@
   },
   {
    "file": "docs/sources.md",
-   "line": 191,
+   "line": 196,
    "starts": "| `databricks-gte-large-en` | no preview mark | 1,024 | 8,19",
    "figures": "the dimensions and the token limit the model's public page gives",
    "reasons": [
@@ -212,7 +212,7 @@
   },
   {
    "file": "docs/sources.md",
-   "line": 192,
+   "line": 197,
    "starts": "| `databricks-bge-large-en` | no preview mark | 1,024 | 512 ",
    "figures": "the dimensions and the token limit the model's public page gives",
    "reasons": [
@@ -222,7 +222,7 @@
   },
   {
    "file": "docs/sources.md",
-   "line": 228,
+   "line": 233,
    "starts": "7. **Not established:** that this open release and Databrick",
    "figures": "S6 of this file",
    "reasons": [
@@ -232,7 +232,7 @@
   },
   {
    "file": "docs/sources.md",
-   "line": 233,
+   "line": 238,
    "starts": "`https://docs.databricks.com/api/workspace/vectorsearchindex",
    "figures": "the time the page was read",
    "reasons": [
@@ -242,7 +242,7 @@
   },
   {
    "file": "docs/sources.md",
-   "line": 262,
+   "line": 267,
    "starts": "`https://docs.databricks.com/api/workspace/pipelines/get` (t",
    "figures": "the time the page was read",
    "reasons": [
@@ -252,7 +252,7 @@
   },
   {
    "file": "docs/sources.md",
-   "line": 288,
+   "line": 293,
    "starts": "- `https://docs.databricks.com/aws/en/machine-learning/found",
    "figures": "S6 of this file",
    "reasons": [
@@ -262,7 +262,7 @@
   },
   {
    "file": "docs/sources.md",
-   "line": 303,
+   "line": 308,
    "starts": "| Qwen3-Embedding-0.6B (Public Preview) | `system.ai.qwen3-e",
    "figures": "the model's name, as its public page gives it",
    "reasons": [
@@ -272,7 +272,7 @@
   },
   {
    "file": "docs/sources.md",
-   "line": 330,
+   "line": 335,
    "starts": "## S11. Genie Agents",
    "figures": "the heading's own number, S11",
    "reasons": [
@@ -282,7 +282,7 @@
   },
   {
    "file": "docs/sources.md",
-   "line": 357,
+   "line": 362,
    "starts": "9. **Not established:** that a Free Edition workspace offers",
    "figures": "S1.9 and S1.11 of this file",
    "reasons": [
@@ -292,13 +292,135 @@
   },
   {
    "file": "docs/sources.md",
-   "line": 393,
+   "line": 395,
+   "starts": "`https://docs.databricks.com/aws/en/getting-started/free-edi",
+   "figures": "the time the page was read, and S1 of this file",
+   "reasons": [
+    "page",
+    "section"
+   ],
+   "sha256": "874e90c3f5df87456921d24521d0f3633c06398250d4b80767d3f889aba518f7"
+  },
+  {
+   "file": "docs/sources.md",
+   "line": 432,
+   "starts": "5. **What a notebook's own authentication is** (the SDK page",
+   "figures": "S4.4 of this file",
+   "reasons": [
+    "section"
+   ],
+   "sha256": "ad673011b01754dd59f9580d90971080ada8af888f8a49aafbfbc3b7f008c220"
+  },
+  {
+   "file": "docs/sources.md",
+   "line": 441,
+   "starts": "- that `pip` can install `databricks-openai` there, since ou",
+   "figures": "S1.3 and S12 of this file",
+   "reasons": [
+    "section"
+   ],
+   "sha256": "c12b9b8fc68984807eed98d7e19c1e8b6c6e75b3ee4f3e2ae034bea25ec0afc6"
+  },
+  {
+   "file": "docs/sources.md",
+   "line": 445,
+   "starts": "## S15. GPT OSS 120B, as Databricks serves it",
+   "figures": "the section's own number, and the model's name as the page gives it",
+   "reasons": [
+    "section",
+    "page"
+   ],
+   "sha256": "d865f637eb37fceb8a21251adb99a78b9d8505fd946328afcd8d02feab85c2ef"
+  },
+  {
+   "file": "docs/sources.md",
+   "line": 455,
+   "starts": "1. **Its names:** the model service `system.ai.gpt-oss-120b`",
+   "figures": "the model's context window, as the page gives it",
+   "reasons": [
+    "page"
+   ],
+   "sha256": "eacafe2c6209122eaef4932b06f4d96a2d204e7c72d361382956dd9f4d1bfefd"
+  },
+  {
+   "file": "docs/sources.md",
+   "line": 486,
+   "starts": "2. **Licence: Apache-2.0.** The card's licence field says so",
+   "figures": "the licence's name and version, and the length and hash of the licence file, as the model's own page gives them",
+   "reasons": [
+    "page"
+   ],
+   "sha256": "f261ad07787bd500374b09e26a61000a7fff343fa9a908551a2703aa579618f9"
+  },
+  {
+   "file": "docs/sources.md",
+   "line": 500,
+   "starts": "5. **Not established:** that Databricks serves this release ",
+   "figures": "S5 of this file",
+   "reasons": [
+    "section"
+   ],
+   "sha256": "d18dbceec76f944134c6cc3371ae79f5a2987d2b3991c25362e721c1ace0a8fe"
+  },
+  {
+   "file": "docs/sources.md",
+   "line": 531,
+   "starts": "`https://docs.databricks.com/aws/en/ai-gateway/usage-trackin",
+   "figures": "the time the page was read",
+   "reasons": [
+    "page"
+   ],
+   "sha256": "26f9a65bc6219f0eb4df602dd9555883973393cc2e4cb99bd9f09af34747a306"
+  },
+  {
+   "file": "docs/sources.md",
+   "line": 552,
+   "starts": "- `https://docs.databricks.com/aws/en/ai-search/ai-search` ·",
+   "figures": "S3 and S4 of this file",
+   "reasons": [
+    "section"
+   ],
+   "sha256": "ff618b06edf8bb715a8977aae68e23fe4abf069a09b1473d011c82e7bf94ea58"
+  },
+  {
+   "file": "docs/sources.md",
+   "line": 576,
+   "starts": "## S20. Databricks Apps",
+   "figures": "the section's own number",
+   "reasons": [
+    "section"
+   ],
+   "sha256": "9e8a7e47e6b4ee32218da5f156fe6e3e7ad186808cc4ec32ec2a4a7fb93142ba"
+  },
+  {
+   "file": "docs/sources.md",
+   "line": 611,
    "starts": "| 75 queries within fair use | **Not put to the test:** no t",
    "figures": "the 75 cases of the test set, as the brief's open point named them; the 38 made-up questions",
    "reasons": [
     "count"
    ],
    "sha256": "c83eb728db2f7172c68a9c0f95fac17e12bf81fa49b14e775584f26616ac7f47"
+  },
+  {
+   "file": "docs/sources.md",
+   "line": 450,
+   "starts": "8. **What the owner's first run showed** (17 December 2026; ",
+   "figures": "item 3 and item 1 of S14, and S15.1",
+   "reasons": [
+    "section"
+   ],
+   "sha256": "f0bfa56f6cba94669c0545df7dd8821f90bb653ea4f5755ec04039dea104e87b"
+  },
+  {
+   "file": "docs/sources.md",
+   "line": 638,
+   "starts": "3. **A default execution timeout.** The serverless notebooks",
+   "figures": "two and a half hours (9,000 seconds): the serverless notebooks page's own default",
+   "reasons": [
+    "page"
+   ],
+   "sha256": "2c2e64618de845cda2b37c245eef5ce7e6f881d9170dca7a51f6ebeeba832270"
   }
  ]
 }

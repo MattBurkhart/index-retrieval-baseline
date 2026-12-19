@@ -8,7 +8,8 @@ Ask the index answers a question from the State Captive Index's public claims. I
 it finds the states a question names, and sends its model every claim of those states. The question here is how
 well vector search finds the claims an answer needs, beside that, when the same claims are chunked three ways.
 
-Only retrieval is measured. No model writes an answer, and nothing here changes Ask.
+Only retrieval is measured. No model writes an answer in the measurement, and nothing here changes Ask. The
+answering agent, built later, is described at the end of this page.
 
 ## The corpus
 
@@ -114,7 +115,7 @@ single case's value, so they are kept private with the results by case.
 
 ## What was not measured
 
-- **No answer.** Finding a claim is not the same as answering from it.
+- **No answer, in the measurement.** Finding a claim is not the same as answering from it.
 - **One model, one way.** One open model, its own query instruction, exact search, no reranker and no keyword
   search on the test set. Another model or setting could move every number.
 - **A small corpus and a small test set.** One group is a small share of the 66, so a difference of one or two
@@ -132,3 +133,46 @@ test set and stand for nothing about it. They have two uses:
   It is not an arm of the measurement.
 - **The run on Databricks** searches with them, since nothing made from the test set is sent there.
   `docs/runbook.md` has the steps.
+
+The answering agent asks them again, with more made-up questions written later (`data/rag/questions_new.json`)
+for what the first ones don't reach. Each was read against the test set before any use. Its own stand-in is a
+model: `baseline/rag/standin.py` returns drafts made by code from each question's made-up key, some built wrong
+on purpose, so that every way the path can end is run with no model and no key.
+
+## The answering agent
+
+**What it does.** One made-up public question goes in, and one shown answer comes out, in Ask's order:
+
+1. **The states.** Ask's own state finder finds the states the question names. With more than Ask allows, code
+   declines before any search or model. With none, the model is called with no claims, as Ask does it, and may
+   only decline.
+2. **Retrieval.** A search over the public claims, one chunk to a claim, filtered to the states found, chooses
+   the claims. Their text comes from the verified state files, so the index chooses and the files speak.
+3. **The model.** A hosted open model is sent Ask's instructions, adapted in three named passages for claims
+   that were retrieved and not whole state files, with the claims and the question.
+4. **The contract.** The answer must be one JSON object of Ask's shape, or nothing it wrote is shown.
+5. **The check.** Ask's sentence check holds each sentence to the claims it cites: it must cite a claim it was
+   given, hold no address, hold no figure that its claims don't hold, and keep the check's other rules. A
+   sentence that fails is withheld, with every reason that applies.
+6. **What is shown** is built by code from the state files and Ask's fixed texts.
+
+**What is Ask's, unchanged:** the state finder, the scope line, the contract, the check with the live server's
+extra rule switched on, and everything shown. The copies are in `baseline/rag/answering/ask/` and
+`baseline/rag/answering/prompts/`, each held to its SHA-256.
+
+**What differs from Ask:** retrieval is a search and not the whole state; the model and how it is called; the
+three passages of the instructions; and the barred check, which runs on the Mac over the downloaded answers,
+since the list never goes to Databricks. A sentence the Mac's check would withhold is never used.
+
+**What the check does not show.** It shows that a shown sentence cites a claim the model was given and keeps the
+rules. It does not show that the sentence says what the claim says, or that the claim is the one the question
+needs.
+
+**The measures,** set before any run, with no target: the states found and the branch taken; the outcome; the
+claims retrieved, and whether each group of the question's made-up key has one among them; the sentences
+drafted, passed and withheld, with the reasons; whether a shown sentence cites each group of the key; the
+claims cited beyond the key; and the tokens. Their numbers came out of Databricks and are kept private.
+
+**What was not measured:** whether a sentence that passed is right; how the answers vary from run to run; and
+the check for a claim marked not settled, which no run reached. That check and its wording are proven offline
+only, by the check's fixtures.

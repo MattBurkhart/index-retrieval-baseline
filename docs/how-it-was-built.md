@@ -32,6 +32,10 @@ story in plain words.
 | The first look, the first run, the rerun | The owner's three sittings on Databricks, in that order |
 | The working repository | The private repository the work was done in |
 | The public version | This copy: an allow-listed export of the working repository, with a fresh history |
+| The refresh | The index's later release of the same claims, built beside the measurement's files and never in their place |
+| The stand-in model | Drafts made by code from the public claims, so the answering path runs with no model. No model wrote them |
+| A decline | An answer that says why it gives none: by code, before any model, or by the model under Ask's prompt |
+| The barred list | Ask's list of private firms that no shown sentence may name. It is held as hashes and kept private |
 
 ## The rules every stop kept
 
@@ -44,6 +48,8 @@ story in plain words.
 5. **Every number comes from a record,** built by code. None is typed.
 6. **Every test has a control.** A check that can't fail proves nothing, so each one is shown to fail when it
    should.
+7. **The barred names never go to Databricks.** They are checked on the Mac, over the downloaded answers, before
+   any answer is used.
 
 ## The stops
 
@@ -108,6 +114,33 @@ agent by hand. He downloaded the results. They are kept private.
 The working repository's own record labels were taken out of every file that came across. Where a comment used
 to cite a ruling by its label, it now states the rule in plain words.
 
+### The answering agent
+
+The second part asked a different question: can an agent on Databricks answer from the index's claims and be
+held to Ask's own check? It went by stops too.
+
+- **The plan.** The session read the pages on calling a hosted model, on tracing and on files in volumes, and
+  recorded them in `docs/sources.md`. The measures were set before any run, with no target.
+- **The refresh.** The index's later release of its claims was taken as Ask pins it, and chunked and embedded
+  the same way as before, in `data/rag/`. The measurement's files were left as they were, since they are the
+  record of what was measured.
+- **The copies of Ask's prompt and check.** Ask's modules and instructions were copied by code, each held to its
+  hash, so the check the agent runs is Ask's own. Fixtures written from the public claims show each reason of
+  the check failing on its own, beside a twin that passes.
+- **More made-up questions,** for what the first ones don't reach: advice, an instruction, a type of captive the
+  index doesn't cover, and two states compared. The reviewer read each against the test set before any use.
+  Some were dropped. No public question is written from a claim marked not settled, so the check for that mark
+  is proven offline only, by its fixtures, and no run tested it.
+- **The stand-in model,** so the whole path runs with no network and no key.
+- **The first run,** by the owner. It taught two things. A volume refuses an append to a file that is already
+  there, so every file in it is now written whole, in one write. And the hosted model is called by its
+  endpoint's name.
+- **The second run.** The owner downloaded its answers. The barred names were checked on the Mac, and the
+  measures were computed there and kept private. They caught a sentence that was true to the claim it cited and
+  still answered a neighboring question.
+- **This version** added the agent's code, data and tests, cut from the working repository the same way, by the
+  same rules.
+
 ## How a stop was checked
 
 1. **The session ran every test and every control,** and reported each result, with what was not established.
@@ -124,4 +157,6 @@ pages left several points open, and only the owner's own runs settled them. `doc
 - Push a commit.
 - Write a test-set question's text to a file, a log or a message.
 - Send anything made from the test set to Databricks.
+- Send the barred list anywhere.
+- Call the answering model. Only the owner's runs on Databricks did.
 - Change Ask.

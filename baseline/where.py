@@ -13,6 +13,7 @@ PUBLIC = (ROOT / MARKER).is_file()
 
 # What the working repository holds and the public version never does.
 PRIVATE = ("data/key", "results/frozen", "results/databricks", "results/databricks_computed",
+           "results/databricks_rag", "results/databricks_rag_computed",
            "docs/build-record", "docs/showcase_paragraph.md", "data/barred_sha256.json", "CLAUDE.md")
 
 # The public README: at the top of the public version, and in the overlay folder of the working repository.

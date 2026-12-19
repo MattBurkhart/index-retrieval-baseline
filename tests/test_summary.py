@@ -13,7 +13,16 @@ from tests.util import NEEDS_FROZEN
 
 ROOT = Path(__file__).resolve().parent.parent
 ADDRESSES = ("https://captiveindex.realtech.one/", "https://ask.captiveindex.realtech.one/",
-             "https://www.youtube.com/watch?v=EJs7h3xqyz4")
+             "https://www.youtube.com/watch?v=EJs7h3xqyz4", "https://www.youtube.com/watch?v=n-yVeofq_fs")
+AGENT_VIDEO = ADDRESSES[3]
+
+
+def address_problems(text):
+    """What is wrong with the README's web addresses: each ruled one is there, no placeholder, and no other."""
+    found = set(re.findall(r"https?://[^\s)>]+", text))
+    bad = [f"it lacks {a}" for a in ADDRESSES if a not in found]
+    bad += ["it holds the placeholder VIDEO_URL"] if "VIDEO_URL" in text else []
+    return bad + [f"it holds {a}, which is not ruled" for a in sorted(found - set(ADDRESSES))]
 
 
 class TheSummary(unittest.TestCase):
@@ -132,11 +141,14 @@ class TheReadme(unittest.TestCase):
         self.assertIn("Filtered search reached every group only at its top 20, which is close to sending the whole "
                       "state", text)
 
-    def test_it_gives_the_three_public_addresses_and_no_placeholder(self):
-        for address in ADDRESSES:
-            self.assertIn(address, self.text)
-        self.assertNotIn("VIDEO_URL", self.text)
-        self.assertEqual(sorted(set(re.findall(r"https?://[^\s)>]+", self.text))), sorted(ADDRESSES))
+    def test_it_gives_the_four_public_addresses_and_no_placeholder(self):
+        self.assertEqual(address_problems(self.text), [])
+
+    def test_control_with_the_answering_videos_address_taken_out_it_fails_for_that_alone(self):
+        """Said before running: the README with the answering video's address taken out lacks that address, and
+        nothing else is wrong."""
+        self.assertEqual(self.text.count(AGENT_VIDEO), 1)
+        self.assertEqual(address_problems(self.text.replace(AGENT_VIDEO, "")), [f"it lacks {AGENT_VIDEO}"])
 
     def test_every_file_it_links_to_is_in_the_public_version(self):
         """Read here against the overlay and the repository; the export tool reads the cut's own README again."""

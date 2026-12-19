@@ -1,0 +1,38 @@
+{
+ "what": "The files the answering notebook reads from the volume. Two were uploaded for the refresh and are not built again. The code bundle is built by baseline/rag/agent.py: the answering path's code and data, public and holding no barred hash and nothing made from the test set.",
+ "files": {
+  "state_files.jsonl": "cb99ae28a003deba97e2ea75d9b34fcb62a12cdc9226d2b70c507b827d94562b",
+  "public_questions.jsonl": "acef303ba870f14cbecc743eaba952b547a0c2f26d9c6b1340ce98e70ecc32b8",
+  "agent_code.jsonl": "a7abafb016a8fcb317340993cedc77cf5a07ae94ee8057e754a1f622555d8397",
+  "public_questions_new.jsonl": "773b2161cb580ee8bc8bfea92af37b86d9c94f1d42dbe4bec6bbf03ad3be31b3"
+ },
+ "bundled": {
+  "__init__.py": "de991e3d8ac10bb3c0e05b0a5621c3fcae4d542b7ab646086f616d133a859ba9",
+  "adapter.py": "1bca6ccdc9a74ef90555b73ebf184c7e96229790e0d579b707e123c3ca42e43c",
+  "pipeline.py": "ef279757fb1a87e6c40d2c81dbcdf08b412b59896403df1d39c22470e0a0f341",
+  "prompt.py": "7af48ea97dc9c0ced6ae131b6d42205295041a34bcfcf3ae198e88b01da99ce4",
+  "selftest.py": "49176cba29b96edb91315dd89fb4e10fb93212f79296e901ed8688fd8ca90de7",
+  "show.py": "f6ea4a8bd9686d8f8029bfbbaa985006ac887b278f3e2c29458cb46950b7607f",
+  "tracing.py": "4ae2f409ab16baf4b285439f845ead1ef320cedbb4f44c8cd419d005fca11df2",
+  "ask/__init__.py": "7fd07224ce1c6bd6acdad8c19d94b1785bce8b04cfdea782ded4597e26ef6622",
+  "ask/barred.py": "d43ff1baa8f6c27704f59e64c0d07eac3f1573c2d75944f5e0e94cab290fea26",
+  "ask/checks.py": "6692225e8fd7d64c67ae60f0474d001258e87168a0ae1331ddd730f6b9b76496",
+  "ask/contract.py": "ff8ea7f30cb993ca7e302645dc590db6eff1d2c63fcbed1ef50245e07c71f404",
+  "ask/figures.py": "6669889905c72b05c0925c8ea21810161bf57b6ef3feec5ad79e9c743c7a623e",
+  "ask/prompt.py": "86410c996fc80fd7c1dd33355a345ab1a755c0bbe7e4489d60b406b32e7bbcdf",
+  "ask/render.py": "e1309199b104b2494d90db7fe607464ed72a1e0e1fbb7e0dcd27243e14f1c154",
+  "ask/retrieve.py": "cfd74748d4f90d75e91d481a59b707a508e75a3984f87d6ebf3f42e395ed2e32",
+  "ask/scope.py": "c933e7457e3d6d711671a7c52aca048d033af1d27d2ff855b507f2e4c517c8e5",
+  "ask/states.py": "b755d496a844735955cf4464f4ff7cfb4c77933e16fa52e7b310a1000af819e5",
+  "ask/wording.py": "300c593a7dcfcd45328620456c9170b70c648df15e2901b15583282452310650",
+  "ask/wordings.json": "6ab6d01f2630eb61d90b599fe7c3171775a530e4c4f7d00eeda2e8433ed6388b",
+  "ask/texts.json": "8d6d61775b4f12b3c6cee4fdebaa5c07e0846cf511b21aadca8f9db134076ff6",
+  "prompts/answer_retrieved_v1.md": "28a959d3649e93fb401111026163e63bb29a4a8d284f1e5d15dc9e0b55e35fe8",
+  "fixtures.json": "089a965222e7291c00538434b6acacc77b945e12d03f79ae5689753e51261557",
+  "expected.json": "fbf9b3c9a0e52b33ab67b0e1ac9236d69de52e9163466ad841d473d1eec32d02"
+ },
+ "questions": {
+  "the 38": true,
+  "the nine new ones": true
+ }
+}

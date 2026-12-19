@@ -17,6 +17,17 @@ field is in this file's words.
 **Stop 3b read no page.** It added rows to S12, and notes at S10.7 and S11.5, from the owner's rerun of 13
 December 2026 as the research chat recorded it. Those are the owner's observations, not pages.
 
+**The plan for an answering notebook added S13 to S20,** read on 16 December 2026 between 23:32 and 23:36 PST.
+Each page was read as its own Markdown copy, which is the page's address with `.md` after it, fetched with no
+sign-in and no cookie. The console was not opened, no request went to a workspace, and no model was called. The
+same day's rows in S12 are the owner's observations, not pages.
+
+**The answering notebook's stop 3a added S14.8, S15.7 and S21,** read on 18 December 2026 at about 12:05 PST,
+each page as its Markdown copy, fetched with no sign-in and no cookie. The console was not opened and no request
+went to a workspace. S21.1 quotes one more line of a page, whose exact words decide something. S14.8, S15.7 and
+S21.2 are the owner's observations from his first run of the answering notebook, on 17 December 2026, as the
+research chat recorded them: they are not pages, and give no figure from the run.
+
 ## S1. Free Edition limitations
 
 `https://docs.databricks.com/aws/en/getting-started/free-edition-limitations` · last updated 16 November 2026
@@ -380,6 +391,261 @@ They are not pages.
 | The search client | the same | `databricks-ai-search` installed and ran. |
 | Genie Agents on Free Edition | the same | Offered. An agent was made over the one table. |
 | Where Genie's instructions go | the same | Configure, Instructions, General Instructions. The owner's screen had no "Text" tab. |
+| Chat models through Unity Gateway | the owner's look of 16 December 2026 | The Models tab offers chat models by their `system.ai` names, `system.ai.gpt-oss-120b` among them, and no Claude model. A test question to that model was answered in the console. |
+| Serving endpoints of the owner's own | the same | None. The hosted models are reached by name. |
+| Apps | the same | "Create app" is offered. |
+| The index page's warning | the same | The page of `r1_managed` warns: "Syncs fail if your sync interval exceeds the source table's delta.deletedFileRetentionDuration (default 7 days)". No documentation page read says this (S19). |
+
+## S13. Free Edition limitations, read again
+
+`https://docs.databricks.com/aws/en/getting-started/free-edition-limitations` · last updated 16 November 2026,
+the date S1 gives · read 16 December 2026, at 23:32 PST
+
+1. **Model serving.** The row is as S1.4 has it, with one more line: no custom models on GPU, and no batch
+   inference. It gives no number of endpoints, and names no model.
+2. **Apps.** The row allows up to 3 apps to an account. An app runs for up to 24 hours after it is started,
+   updated or redeployed, and is then stopped automatically. It can be started again at any time.
+3. **The page has no row for** Unity Gateway, model services, tokens or requests to a hosted model, MLflow or
+   tracing. The only words on usage are S1.2's: a fair usage policy, a shut-down of compute for the rest of the
+   day or the month, and no number.
+4. **Not supported:** the list still names Knowledge Assistant, and does not name Apps, tracing or Unity Gateway.
+5. Verifying an identity through LinkedIn gives limited access to AI Runtime. The page names no other limit that
+   it raises.
+
+## S14. Calling a hosted model from a notebook
+
+Read 16 December 2026, at 23:33 PST.
+
+- `https://docs.databricks.com/aws/en/ai-gateway/query-model-services` · last updated 2 December 2026
+- `https://docs.databricks.com/aws/en/unity-gateway/quickstart` · 3 December 2026
+- `https://docs.databricks.com/aws/en/machine-learning/model-serving/score-foundation-models` · 16 December 2026
+- `https://docs.databricks.com/aws/en/machine-learning/model-serving/query-chat-models` · 16 December 2026
+- `https://docs.databricks.com/aws/en/dev-tools/sdk-python` · 15 December 2026
+- `https://docs.databricks.com/aws/en/sql/language-manual/functions/ai_query` · 15 December 2026
+
+1. **Two unified interfaces,** both under the path `/ai-gateway/mlflow/v1`: `responses`, which the page
+   recommends, and `chat/completions`. The request names the model service by its full name, such as
+   `system.ai.gpt-oss-120b`.
+2. **Every example on the first two pages passes a token:** a personal access token, or an OAuth token got by
+   logging in with the command-line tool. This repository's rules allow neither.
+3. **The package `databricks-openai`** is the page's way to use the OpenAI client. The page says it gives an
+   OpenAI client whose authorization is configured automatically. It is installed in the notebook with `pip`,
+   and Python is restarted. The chat page's example is `from databricks_openai import DatabricksOpenAI`, then
+   `DatabricksOpenAI()` with no argument, then `client.chat.completions.create(model=…, messages=…,
+   max_tokens=…)` with the model service's name. No token and no address is written.
+4. **The same page's requirements say a token is needed** to send a request through the OpenAI client. The page
+   does not square the two statements.
+5. **What a notebook's own authentication is** (the SDK page): it relies on a temporary personal access token
+   that Databricks generates in the background for its own use, and deletes after the notebook stops running.
+   So "without a token" means that no person makes one, keeps one or sees one. Databricks makes a temporary one
+   for itself, as it does for the search client (S4.4).
+6. **`ai_query`,** the SQL function, is a second way that needs no token made by hand. It takes a `system.ai`
+   model service name, and has `modelParameters`, `responseFormat` and `failOnError`. The page says only usage
+   tracking applies to it: rate limits and guardrails do not.
+7. **Not established:**
+   - that `DatabricksOpenAI()` works in a Free Edition notebook on serverless compute;
+   - that `pip` can install `databricks-openai` there, since outbound access is limited (S1.3). The search
+     client's package did install (S12);
+   - whether the answer's `usage` counts reasoning tokens apart.
+8. **What the owner's first run showed** (17 December 2026; an observation, not a page). In a Free Edition
+   notebook on serverless compute, `DatabricksOpenAI()` with no argument and no token made by hand reached the
+   workspace. Called with the model service's name, `system.ai.gpt-oss-120b`, in the form item 3 describes, the
+   call was answered `NotFoundError`. Called with the endpoint's name, `databricks-gpt-oss-120b` (S15.1), the
+   same call went through the whole answering path.
+   - **Settled:** on that workspace, with the client as the notebook installed it then, the default client
+     takes the endpoint's name. The notebook now sends that name.
+   - **Not settled:** why the model service's name was refused there, and whether a client pointed at Unity
+     Gateway's path (item 1) would take it. Nothing here says the page's example is wrong.
+
+## S15. GPT OSS 120B, as Databricks serves it
+
+Read 16 December 2026, at 23:33 PST.
+
+- `https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models` · last updated
+  16 December 2026
+- `https://docs.databricks.com/aws/en/machine-learning/model-serving/query-reason-models` · 16 December 2026
+- `https://docs.databricks.com/aws/en/machine-learning/model-serving/structured-outputs` · 10 November 2026
+- `https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/limits` · 16 December 2026
+
+1. **Its names:** the model service `system.ai.gpt-oss-120b`, and the endpoint `databricks-gpt-oss-120b`. It
+   takes text only. The page gives its context window as 128K tokens.
+2. **It always reasons.** The reasoning page lists the GPT OSS models as "Reasoning only". `reasoning_effort`
+   takes `"low"`, `"medium"` or `"high"`, and `"medium"` is the default. The page's example sends it with
+   `max_tokens` to `chat/completions`.
+3. **The answer comes as a list of blocks,** not as one string: a block of type `reasoning`, which holds a
+   summary, and a block of type `text`. The answer is the text of the `text` block.
+4. **Structured outputs.** A request may carry `response_format`, of type `json_schema` (with a `name`, a
+   `schema` and `strict`) or `json_object`. The page's two examples use the smaller GPT OSS model.
+   - Only part of JSON Schema is supported. Not supported: `pattern`, and `anyOf`, `oneOf`, `allOf`,
+     `prefixItems` and `$ref`. A list of types is allowed only as one type with `"null"`.
+   - A schema may hold at most 64 keys. Length and size keywords, such as `maxLength`, are not enforced.
+   - The page says structured outputs add to the tokens a request uses.
+5. **Limits.** The most output tokens in one answer is 25,000. The table of rate limits is for workspaces on
+   the Enterprise tier, and gives this model 1,000,000 input tokens a minute, 100,000 output tokens a minute
+   and 360,000 requests an hour. `max_tokens` is reserved against the output limit before a request is admitted,
+   and what is not used is given back.
+6. **Not established:** any limit for a Free Edition account. None of the four pages names Free Edition, and
+   the limits page's table is for another tier.
+7. **Which name a call takes** (an observation, not a page): on the owner's run, the default client of S14.3
+   took the endpoint's name and refused the model service's name. See S14.8.
+
+## S16. GPT OSS 120B: its own page and its licence, read before any use
+
+`https://huggingface.co/openai/gpt-oss-120b` (the model's page), its file record at
+`https://huggingface.co/api/models/openai/gpt-oss-120b`, and its files `README.md`, `LICENSE` and
+`USAGE_POLICY` · read 16 December 2026, at 23:33 PST, with no sign-in · the record gives the repository's last
+change as 26 August 2025, at revision `b5c939de8f754692c1647ca79fbf85e8c1e70f8a`
+
+The owner's ruling names this model, and asks for its licence to be recorded from its own page before use.
+
+1. **Source.** The repository `openai/gpt-oss-120b` on Hugging Face, published by the account `openai`. It is
+   public and not gated.
+2. **Licence: Apache-2.0.** The card's licence field says so, and the repository holds a `LICENSE` file, which
+   is the Apache License, Version 2.0: 201 lines, with SHA-256
+   `58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd`. Apache-2.0 allows use for any purpose,
+   and puts no condition on what a model's output is used for. **So it allows this use:** asking the model, as
+   Databricks hosts it, to answer from public claims.
+3. **A usage policy** sits beside the licence, in the file `USAGE_POLICY`. It is one short paragraph. Its one
+   condition is that whoever uses the model agrees to comply with all applicable law.
+4. **What the card says of the model.**
+   - It is an open-weight reasoning model of 117 billion parameters, 5.1 billion of them active.
+   - It was trained on the publisher's harmony response format, and the card says it works correctly only
+     with that format. A hosted interface applies the format itself.
+   - Its reasoning effort is low, medium or high.
+   - It gives its chain of thought, which the card says is not meant to be shown to end users.
+   - The card lists structured outputs among what it can do.
+5. **Not established:** that Databricks serves this release unchanged, and how it applies the format. Databricks'
+   own terms for the model, if it has any beyond S5, were not looked for.
+
+## S17. MLflow tracing
+
+Read 16 December 2026, at 23:34 PST.
+
+- `https://docs.databricks.com/aws/en/mlflow3/genai/tracing/overview` · last updated 8 October 2026
+- `https://docs.databricks.com/aws/en/mlflow3/genai/tracing/manual-tracing` · 9 October 2026
+- `https://docs.databricks.com/aws/en/mlflow3/genai/tracing/automatic-tracing` · 9 October 2026
+- `https://docs.databricks.com/aws/en/mlflow3/genai/tracing/integrations/openai` · 9 October 2026
+- `https://docs.databricks.com/aws/en/mlflow3/genai/tracing/trace-unity-catalog` · 16 December 2026
+
+1. A trace records the inputs, outputs, latency and token usage of each step. It is kept in an MLflow
+   experiment, and shown on the experiment's Traces tab.
+2. **The package** is installed with `%pip install --upgrade "mlflow[databricks]>=3.1.0"`.
+3. **By hand:** `@mlflow.trace` makes a span of a function, and takes `name`, `span_type` and `attributes`.
+   `mlflow.start_span(name=…)` makes a span of a block, with `set_inputs`, `set_outputs` and `set_attributes`.
+   `mlflow.update_current_trace(tags=…)` puts tags on the trace.
+4. **A retrieval step** uses `SpanType.RETRIEVER`, and has to give out a list of `Document` objects, each with
+   `page_content`, `metadata` and an `id`.
+5. **Token counts** show in the trace's summary when `gen_ai.usage.input_tokens` and
+   `gen_ai.usage.output_tokens` are set on the root span.
+6. **Automatic tracing** of the OpenAI client is `mlflow.openai.autolog()`. The page says that on serverless
+   compute it is not on by default, and has to be called.
+7. Traces can also be stored as tables in Unity Catalog. This work does not need that.
+8. **Not established:** that tracing is offered on Free Edition. None of these pages names Free Edition, and the
+   limits page does not list tracing as unsupported (S13.4).
+
+## S18. What a model call costs, and where usage is recorded
+
+`https://docs.databricks.com/aws/en/ai-gateway/usage-tracking` · last updated 14 December 2026 · read
+16 December 2026, at 23:33 PST
+
+1. Unity Gateway records requests to model services in the system table `system.ai_gateway.usage`, with
+   `input_tokens`, `output_tokens` and `total_tokens` for each, and `token_details.output_reasoning_tokens`.
+2. **Who may read it:** an account admin, who sees every row. Every other user may query the view
+   `system.ai_gateway_by_principal.usage`, and sees a row only with the right to manage the endpoint.
+3. The page says usage tracking is a billed feature.
+4. **Not established:** that a Free Edition user can read either, since Free Edition has no account console
+   (S1.9); and what a call to a hosted model costs a Free Edition account, in DBUs or otherwise. No page read
+   gives a price or a quota for it.
+
+## S19. The file-retention setting, and a sync after it
+
+Read 16 December 2026, at 23:34 PST.
+
+- `https://docs.databricks.com/aws/en/delta/table-properties` · last updated 15 December 2026
+- `https://docs.databricks.com/aws/en/delta/history` · 15 December 2026
+- `https://docs.databricks.com/aws/en/delta/vacuum` · 15 December 2026
+- `https://docs.databricks.com/aws/en/tables/features/change-data-feed` · 15 December 2026
+- `https://docs.databricks.com/aws/en/optimizations/predictive-optimization` · 16 December 2026
+- `https://docs.databricks.com/aws/en/ai-search/ai-search` · 15 December 2026, and
+  `https://docs.databricks.com/aws/en/ai-search/create-ai-search` · 16 December 2026: both read again, and both
+  changed since S3 and S4 were written
+
+1. **The setting** is the table property `delta.deletedFileRetentionDuration`. It is the shortest time a data
+   file that the table no longer uses is kept before it may be deleted. Its default is `interval 1 week`, and
+   the page recommends that or longer.
+2. **It is set by hand** with `ALTER TABLE … SET TBLPROPERTIES`. The history page's own example sets it to
+   `interval 30 days`. `delta.logRetentionDuration`, which is how long a table's history is kept, defaults to
+   `interval 30 days` and must not be the shorter of the two.
+3. **What deletes the files:** `VACUUM`. For Unity Catalog managed tables, predictive optimization runs it
+   without being asked, and is on by default.
+4. **The change data feed is not permanent.** Its records can be read only inside a retention window: change
+   data files follow the table's retention, and `VACUUM` deletes them. Once a version is removed, its changes
+   can no longer be read.
+5. **An index on a standard endpoint is updated incrementally:** a sync handles only what changed since the
+   last sync, and it needs the table's change data feed (S3.5). Read with item 4, this is the likely reason a
+   sync fails after the window. **That reading is this file's own.**
+6. **Not on any page read:** the warning itself (S12); whether a sync with nothing to change counts as a sync
+   for the window; whether a longer setting, made before the window ends, keeps an index able to sync; and
+   what a refused sync reports. The two AI Search pages do not hold the words "retention" or "vacuum" at all.
+7. **What the pages do give for a sync that is refused:** an index is made from its source table (S4.12), so
+   an index that can no longer sync can be deleted and made again from the table as it stands.
+
+## S20. Databricks Apps
+
+Read 16 December 2026, at 23:35 PST.
+
+- `https://docs.databricks.com/aws/en/dev-tools/databricks-apps/` · last updated 29 October 2026
+- `https://docs.databricks.com/aws/en/dev-tools/databricks-apps/key-concepts` · 15 December 2026
+- `https://docs.databricks.com/aws/en/dev-tools/databricks-apps/get-started` · 16 September 2026
+- `https://docs.databricks.com/aws/en/dev-tools/databricks-apps/deploy` · 15 December 2026
+- `https://docs.databricks.com/aws/en/dev-tools/databricks-apps/resources` · 12 November 2026
+- `https://docs.databricks.com/aws/en/dev-tools/databricks-apps/auth` · 12 November 2026
+
+1. An app is a web application that runs as a container on serverless compute, written with a framework such as
+   Streamlit, Dash or Gradio. The overview points to the Free Edition page for its limits there (S13.2).
+2. **It can be made in the console alone:** Create app, then a template or a custom app. The standard way to
+   deploy is from a workspace folder that holds the app's files, by the Deploy button. The command-line tool is
+   another way, and is not needed.
+3. **An app's files:** its source, an `app.yaml` that gives the command to run, and a `requirements.txt` for
+   its Python packages.
+4. **Its identity.** Each app gets a service principal of its own, and Databricks puts that principal's OAuth
+   client id and secret into the app's environment. So an app holds a credential, which a notebook does not.
+5. **What it may be given:** resources chosen in the console when it is deployed. The list includes a Unity
+   Gateway model service, with the right to execute, and an AI Search index, with the right to select.
+6. **Its address** is made from the app's name and the workspace's id, and can't be changed afterwards.
+7. **Not established:** that a Free Edition app's service principal may be granted a `system.ai` model service,
+   and what an app's hours cost a Free Edition account.
+
+## S21. Files in volumes, and how long a notebook cell may run
+
+Read 18 December 2026, at about 12:05 PST. The Markdown copies give no "last updated" date.
+
+- `https://docs.databricks.com/aws/en/volumes/volume-files`, its section on the limitations of working with
+  files in volumes
+- `https://docs.databricks.com/aws/en/compute/serverless/notebooks`, its section on overspend protection
+- `https://docs.databricks.com/aws/en/spark/conf`, its table of properties for serverless notebooks and jobs
+- `https://docs.databricks.com/aws/en/compute/serverless/limitations`, its job limitations
+
+1. **A volume takes no append and no random write.** The page's words: "Direct-append or non-sequential
+   (random) writes are not supported." Its workaround is to write on a local disk first and copy the result to
+   the volume. The page gives no sentence on a sequential write that replaces a file; its own example of the
+   Files API uploads with `overwrite=true`.
+2. **What the owner's first run showed** (17 December 2026; an observation, not a page). The notebook wrote a
+   line to a file in the volume with Python's `open` in append mode. While the file did not exist, the write
+   made it. Once it existed, the append was refused with `OSError` and the error name `Illegal seek`. Writes
+   that replace a whole file, in one sequential write, were taken on the measurement's rerun of 13 December.
+   The notebook now writes every file in the volume that way, and a test fails on any append or seek in it.
+3. **A default execution timeout.** The serverless notebooks page gives serverless notebooks a default
+   execution timeout of two and a half hours (9,000 seconds), and says queries that run past it are canceled.
+   A workspace admin can change the default, and a notebook can set `spark.databricks.execution.timeout`,
+   which the page says takes precedence.
+4. **What that timeout covers.** The properties page describes `spark.databricks.execution.timeout` as the
+   timeout for Spark Connect queries, with its default for notebooks only. The limitations page says
+   serverless jobs have no query execution timeout by default, and gives serverless compute a maximum runtime
+   of seven days, under the heading of jobs.
+5. **Not settled by these pages:** whether that timeout counts a Python cell that runs no Spark, such as the
+   answering notebook's loop over its questions; whether a serverless notebook is detached when idle; and
+   whether closing the browser's tab, or the computer sleeping, stops a cell that is running.
 
 ## What the pages establish, and what they don't
 
@@ -396,5 +662,20 @@ They are not pages.
 serverless limits page and the model terms. A page for the fair usage policy was looked for and not found: the
 limitations page links none.
 
+**For the answering notebook** (S13 to S20):
+
+| The point | After reading |
+|---|---|
+| A notebook calls a hosted model with no token made by hand | **The pages give a way** (S14.3 and S14.6). That it works on Free Edition is not established. |
+| The model's licence | **Apache-2.0,** with a short usage policy (S16). It allows this use. |
+| The model's settings | Reasoning effort of three levels, an answer in blocks, and a JSON schema of a limited kind (S15). |
+| Tracing on Free Edition | **Not established** (S17.8). The calls are on the pages. |
+| A fair-use limit on model calls | **No number is published for Free Edition** (S13.3, S15.6). |
+| A sync after the retention window | The setting and its default are on the pages. **How a sync behaves past it is not** (S19.6). |
+| Apps on Free Edition | Up to 3, each stopped 24 hours after it starts (S13.2). |
+| The name a call to the model takes | **The endpoint's name, on the owner's run** (S14.8). The model service's name was refused there; why is not settled. |
+| Writing files in a volume | **No append and no random write** (S21.1), as the owner's run met it (S21.2). |
+| How long a cell may run on serverless compute | A default timeout for queries (S21.3). Whether it counts a cell that runs no Spark is **not established** (S21.5). |
+
 **Pages change.** Each was read once, on the date given with it. Before anything is published the owner should
-look again at S1 and S5.
+look again at S1, S5 and S13.
