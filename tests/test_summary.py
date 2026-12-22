@@ -13,7 +13,7 @@ from tests.util import NEEDS_FROZEN
 
 ROOT = Path(__file__).resolve().parent.parent
 ADDRESSES = ("https://captiveindex.realtech.one/", "https://ask.captiveindex.realtech.one/",
-             "https://www.youtube.com/watch?v=EJs7h3xqyz4", "https://www.youtube.com/watch?v=n-yVeofq_fs")
+             "https://www.youtube.com/watch?v=ERn1p1t-12E", "https://www.youtube.com/watch?v=n-yVeofq_fs")
 AGENT_VIDEO = ADDRESSES[3]
 
 

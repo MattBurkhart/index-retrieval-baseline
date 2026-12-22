@@ -4,7 +4,7 @@ One measurement: how well vector search finds the claims a question needs, besid
 them now, with the same claims chunked three ways.
 
 [Ask the index](https://ask.captiveindex.realtech.one/) answers questions from the
-[State Captive Index](https://captiveindex.realtech.one/), whose public export holds 686 sourced claims in 51
+[State Captive Index](https://captiveindex.realtech.one/), whose public export holds 686 claims in 51
 state files. Ask uses no embeddings. It finds the states a question names and sends every claim of those states.
 Here, vector search is scored beside that on Ask's own frozen test set of 75 cases, on one Mac, with an open
 embedding model. It is a measurement and not a change to Ask, and nothing here is deployed.
@@ -43,7 +43,7 @@ The full tables are in [`results/summary.md`](results/summary.md), and the arms 
 
 Two short narrated walkthroughs:
 
-- **The retrieval measurement:** <https://www.youtube.com/watch?v=EJs7h3xqyz4>
+- **The retrieval measurement:** <https://www.youtube.com/watch?v=ERn1p1t-12E>
 - **The answering agent:** <https://www.youtube.com/watch?v=n-yVeofq_fs>
 
 ## How it fits

@@ -14,7 +14,7 @@ f3f8de1e52faa6c7e036e5027cb814de74cd1ee3ea27d31471b334252c6c74b7        514  .gi
 b53d14f42efac2fb0aed6a1de494c0405ae38831fd93ac1d498b8837c8872a5d      2,269  DATA.md
 982e403ac69486e75f07e3cccf43b198c1be349c43deef57a4bc162769eefb00      1,070  LICENSE
 cad366ae755b7e861b8d1ef27064dc907ab95b14a303e7b51de90a7e903f158f        318  PUBLIC_VERSION.json
-ce30c4bac9dcd24ad2b61b60a0908aa4d7b28d7863fd3ae11f79b36a4098d83c     11,121  README.md
+eeeec86f32e9fe4f21fcd1e5015aaa6402a0d7cdd4b45fd6bb3d67989ecd7278     11,113  README.md
 f58728444fbf6dc8ef966bbcb93a04ed77ef3e36828525a8baa1a82d6151990f        109  baseline/__init__.py
 611b8a29e47be3f7381bc72aa926e5109c18cbf8af9959dce3ec02668ba7ed11      6,859  baseline/ask.py
 2a98a0e23ee10476456a088627fa1991b7e0dae5868aa238994e3ba8af1339bb      8,927  baseline/chunks.py
@@ -231,7 +231,7 @@ c998f255042c896f805d90a8c5d7bae82e758ae2ad97d632baebdd34c75ae4bd     16,148  tes
 e06621b5343e4b95e27d273ce1fa6ec68cbb53900c7a9d16983b573044e59aa9     37,567  tests/test_rag.py
 72d427b076a1797e2d483ed8f6d15b160b0be3fe881569c8c243079c715c9abb    102,896  tests/test_rag_agent.py
 9c88fa7028fcfe0a3edc8f2aa953a7ae14355da6a57252be56ea85daf265b828      6,031  tests/test_score.py
-c5d3635496db63a34b080321673f4c6e2124d5fe99245013bc48a3befe6e92d3      9,237  tests/test_summary.py
+3a1ffa631fbe6ddf1b4007cfbbde27b43f22c9e25539cd8821a15b2eae130c95      9,237  tests/test_summary.py
 ac885f7f8931db2efb5b17866d88b3c95ed3514645c47a4015f381918e2dfcea      1,371  tests/util.py
 4e0775d1e301eb2538953d12c1fc02f09a23b5816603df271e9ecf44dca89fb7     23,199  tests/workspace.py
 04f105354c5d7f9e2862d07ff1be730523a160d6f7111a3189787624dda6fec0      3,434  tools/fetch_model.py
@@ -239,8 +239,8 @@ ac885f7f8931db2efb5b17866d88b3c95ed3514645c47a4015f381918e2dfcea      1,371  tes
 
 ```text
 files            226
-bytes            21,209,146
-digest of them   0955445c40617bd4f0d8a5b82908c60853cf69fdcd1752a59450183c25c8831c
+bytes            21,209,138
+digest of them   68d135338933774b454856deb0bf427f0113bada139867bcccd61b769dfc9982
 ```
 
 The digest is the SHA-256 of the lines `<a file's SHA-256>  <its path>`, in the order above.
