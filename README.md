@@ -44,7 +44,7 @@ The full tables are in [`results/summary.md`](results/summary.md), and the arms 
 Two short narrated walkthroughs:
 
 - **The retrieval measurement:** <https://www.youtube.com/watch?v=ERn1p1t-12E>
-- **The answering agent:** <https://www.youtube.com/watch?v=n-yVeofq_fs>
+- **The answering agent:** <https://www.youtube.com/watch?v=0Yks0w10D3c>
 
 ## How it fits
 
